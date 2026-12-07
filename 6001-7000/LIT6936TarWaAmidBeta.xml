@@ -24,8 +24,10 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 <listWit>
                     <witness corresp="BNFabb20" xml:id="A"/>
                     <witness corresp="BNFet211" xml:id="E"/>
-                    <witness corresp="FSUor40" xml:id="H"/><!-- strongly abridged version -->
-                    <witness corresp="FSUor134"  xml:id="J"/><!-- lesser abridged version -->
+                    <witness corresp="FSUor40" xml:id="H">Frankfurt, Universitätsbibliothek Johann Christian Senckenberg, Frankfurt Ms. or. 40, 
+                        which is an abridged version of the text.</witness><!-- stronger abridged version -->
+                    <witness corresp="FSUor134"  xml:id="J">Frankfurt, Universitätsbibliothek Johann Christian Senckenberg, Frankfurt Ms. or. 134,
+                        which is a lesser abridged version of the text</witness><!-- lesser abridged version -->
                     <witness corresp="BLorient814" xml:id="M">BL Oriental 814, which is indicated with M in Hoffmann 2021, but with O in 
                         Derat and Seignobos 2015.</witness>
                     <witness corresp="EMDA75" xml:id="N"/>
@@ -99,6 +101,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             <change when="2026-06-18" who="CH">Update variants from #J up to #Kalaabetara and text from #T up to #Urelyanos</change>
             <change when="2026-07-14" who="CH">Update variants from #J up to #Fitalos and text from #T up to #Yolyanos</change>
             <change when="2026-09-14" who="CH">Update variants from #J up to #Galawdewos and text from #T up to #Harqal</change>
+            <change when="2026-12-03" who="CH">Corrected encoding of variants; added listPerson, deleted relation betmas:formerlyAlsoListedAs to LIT1076alMagm</change>
         </revisionDesc>
     </teiHeader>
     <text>
@@ -106,10 +109,8 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             <div type="bibliography">
                 <listRelation>
                     <relation name="dcterms:creator" active="LIT6936TarWaAmidBeta" passive="PRS4711Giyorgis"/>
-                    <relation name="betmas:formerlyAlsoListedAs" active="LIT6936TarWaAmidBeta" passive="LIT1076alMagm"/>
                     <relation name="saws:isDirectTranslationOf" active="LIT6936TarWaAmidBeta" passive="LIT4723TarikaWaldaAmid#t2"/>
                     <relation name="saws:isDifferentTo" active="LIT6936TarWaAmidBeta" passive="LIT6935TarWaAmidAlpha"/>
-                    <relation name="ecrm:P129_is_about" active="LIT6936TarWaAmidBeta#Eskender" passive="PRS1666Alexande"/>
                     <relation name="saws:isDifferentTo" active="LIT6936TarWaAmidBeta" passive="LIT7447AbrTarWA"/>
                 </listRelation>
                 <div type="bibliography">
@@ -146,8 +147,6 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             <note>Edition of the parts from the beginning up to the prophet Samuel (51st generation), based on an unknown source.</note>
                         </bibl>
                     </listBibl>
-                </div>
-                <div type="bibliography">
                     <listBibl type="translation">
                         <bibl corresp="#A #E #H #J #M #N #P #Q #S #T">
                             <ptr target="bm:Hoffmann2021Amid"/>
@@ -174,8 +173,6 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             <note>Translation for the parts from the beginning up to the prophet Samuel (51st generation), translated to Amharic.</note>
                         </bibl>
                     </listBibl>
-                </div>
-                <div type="bibliography">
                     <listBibl type="secondary">
                         <bibl>
                             <ptr target="bm:Hoffmann2021Amid"/><citedRange unit="page">62-66</citedRange>
@@ -192,8 +189,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                         መዋዕሊሆሙ፡ ለነገሥት፡ እምአዳም፡ እስከ፡ ተፍጻሜቶሙ፡ ለእስራኤል፡ ወለአሕዛብ፡ ዘአስተጋብኦ፡ ክቡር፡ ወትሩፍ፡ ክርስቶሳዊ፡ 
                         <persName ref="PRS4711Giyorgis">ጊዮርጊስ፡ ወልደ፡ አሚድ፡</persName> ዘብሔረ፡ 
                         <placeName ref="LOC2804Egypt">ግብጽ።</placeName> 
-                        ወሰላመ፡ እግዚአብሔር፡ የሀሉ፡ ላዕለ፡ <app><lem wit="#J">ንጉሥነ፡</lem><rdg wit="#M">ገብረ፡ እግዚአብሔር፡</rdg></app>
-                        <app><lem wit="#J"/><rdg wit="#M"><persName ref="PRS12476KesadaGiyorgis">ክሳደ፡ ጊዮርጊስ፡</persName></rdg></app>
+                        ወሰላመ፡ እግዚአብሔር፡ የሀሉ፡ ላዕለ፡ 
+                        <app>
+                            <lem>ንጉሥነ፡</lem>
+                            <rdg wit="#J">ንጉሥነ፡</rdg>
+                            <rdg wit="#M">ገብረ፡ እግዚአብሔር፡ <persName ref="PRS12476KesadaGiyorgis">ክሳደ፡ ጊዮርጊስ፡</persName></rdg>
+                        </app>
                         ለዓለመ፡ ዓለም፡ አሜን።</ab>
                 </div>
                 <div type="textpart" subtype="part" xml:id="Introduction">
@@ -210,42 +211,120 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             <ref type="mss" corresp="FSUor40"/> and <ref type="mss" corresp="FSUor134"/>.</note>
                         <ab>ስብሐት፡ ለእግዚአብሔር፡ ቀዳማዊ፡ ዘእንበለ፡ ጥንት፡ ወደኃራዊ፡ ዘእንበለ፡ ተፍጻሜት፡ አብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡ አሐዱ፡ አምላክ፡ 
                             በመለኮቱ፡ ዘኢያገምሮ፡ መካን፡ ወኢይትአመር፡ ዘከመ፡ እፎ፡ ውእቱ፡ 
-                            <app><lem wit="#J #H">ወ</lem><rdg wit="#M">ዘ</rdg></app>ኢይበጽሖ፡ ሕሊና፡ ሰብእ፡ ወኢይረክቦ፡ አልባበ፡ እጓለ፡ እመሕያው፡ 
+                            <app>
+                                <lem>ወኢይበጽሖ፡</lem>
+                                <rdg wit="#J #H">ወኢይበጽሖ፡</rdg>
+                                <rdg wit="#M">ዘኢይበጽሖ፡</rdg>
+                            </app> 
+                            ሕሊና፡ ሰብእ፡ ወኢይረክቦ፡ አልባበ፡ እጓለ፡ እመሕያው፡ 
                             አምላከ፡ አማላክት፡ ወእግዚአ፡ አጋእዝት፡ ወጣኔ፡ ዘመደ፡ ተሐዋስያን፡ ወዘዘዚአሁ፡ ፍትረታት፡ ገባሬ፡ ኵሉ፡ ዘይትረከብ፡ ወረካቤ፡ ኵሉ፡ ፈጣሪሆሙ፡ ለእለ፡ ሀለዉ፡ 
                             ወይሄልዉ፡ ወይትሌዓል፡ እምኵሉ፡ ፍጥረት፡ ዘይሴባሕ፡ በኵሉ፡ ልሳናት፡ ወይትቄደስ፡ በኵሉ፡ በሐውርት፡ ዘኢይትከሀል፡ ይትነገር፡ ክዋኔሁ፡ ወኢይረክቦ፡ 
-                            <app><lem wit="#J #H"/><rdg wit="#M">ሙስና፡</rdg></app> አልቦ፡ ተፍጻሜት፡ ለመንግሥቱ።
+                            <app>
+                                <lem/>
+                                <rdg wit="#J #H"/>
+                                <rdg wit="#M">ሙስና፡</rdg>
+                            </app> 
+                            አልቦ፡ ተፍጻሜት፡ ለመንግሥቱ።
                             ነአኵቶ፡ ለዘጸገወነ፡ ሠናይቶ፡ ወንስአሎ፡ ከመ፡ ይሠሃል፡ ላዕሌነ፡ በዝ፡ ዓለም፡ ወበዘይመጽእ፡ ዓለም፡ አሜን። 
                             ወእምድኅረዝ፡ አስተጋባእኩ፡ ውስተ፡ ዝንቱ፡ መጽሐፍ፡ ኵሎ፡ ሐሳባተ፡ እምቀዳሜ፡ ፍጥረተ፡ ዓለም። 
                             ወነገርኩ፡ ውስቴቱ፡ ዘኮነ፡ በመዋዕለ፡ ትካት፡ ወአዝማን፡ እምነገራት፡ ወእምግባራት፡ እንተ፡ ኮነት፡ በውስተ፡ ትውልደ፡ 
-                            ቀደምት፡ <app><lem wit="#J #H">ወዘበጽሐ፡</lem><rdg wit="#M">ወዘበጽሖ፡</rdg></app> በውስተ፡ አሕዛብ፡ 
-                            <app><lem wit="#J #H"/><rdg wit="#M">ወሕዝብ፡</rdg></app> ውስተ፡ ኵሉ፡ 
+                            ቀደምት፡ 
+                            <app>
+                                <lem>ወዘበጽሐ፡</lem>
+                                <rdg wit="#J #H">ወዘበጽሐ፡</rdg>
+                                <rdg wit="#M">ወዘበጽሖ፡</rdg>
+                            </app> 
+                            በውስተ፡ አሕዛብ፡ 
+                            <app>
+                                <lem/>
+                                <rdg wit="#J #H"/>
+                                <rdg wit="#M">ወሕዝብ፡</rdg>
+                            </app>
+                            ውስተ፡ ኵሉ፡ 
                             መንግሥታ<choice resp="CH"><sic>ተ</sic><corr>ት</corr></choice>፡ 
-                            <app><lem wit="#M"/><rdg wit="#J #H">ኵሉ፡</rdg></app> ሕዝብ፡ እምድኅረ፡ ሕዝብ፡ ወመንግሥት፡ እምድኅረ፡ መንግሥት። 
+                            <app>
+                                <lem/>
+                                <rdg wit="#M"/>
+                                <rdg wit="#J #H">ኵሉ፡</rdg>
+                            </app>
+                            ሕዝብ፡ እምድኅረ፡ ሕዝብ፡ ወመንግሥት፡ እምድኅረ፡ መንግሥት። 
                             ወሰመይኩ፡ አስማቲሆሙ፡ ለነቢያት፡ ነቢየ፡ እምድኅረ፡ ነቢይ፡ በበዘመኖሙ፡ ወመዋዕሊሆሙ።
-                            ወዘከርኩ፡ ንስቲተ፡ <app><lem wit="#J #H">እስትግቡአ፡</lem><rdg wit="#M">እስትጉቡአ፡</rdg></app> እምነ፡ መጽሐፈ፡ ትንቢቶሙ፡ 
+                            ወዘከርኩ፡ ንስቲተ፡ 
+                            <app>
+                                <lem>እስትግቡአ፡</lem>
+                                <rdg wit="#J #H">እስትግቡአ፡</rdg>
+                                <rdg wit="#M">እስትጉቡአ፡</rdg>
+                            </app>
+                            እምነ፡ መጽሐፈ፡ ትንቢቶሙ፡ 
                             ወዜናሆሙ፡ ለረዓይት፡ ወለጠቢባን፡ ወለማእምራን፡ ወለመዓልማት፡ ወዘከመ፡ ዓቀሙ፡ ጣልስማተ፡ ዘውእቱ፡ ግልፎ፡ ጣዖት፡ ወተአምራተ፡ ዘኮነ፡ ውስተ፡ ዓለም፡ በበመካኑ። 
-                            ወነገርኩ፡ <app><lem wit="#J #H">ክፍለ፡ ምድር፡</lem><rdg wit="#M">ክፍላ፡ ለምድር፡</rdg></app> ወሰብዓቱ፡ በሐውርተ፡ ኑኆሙ፡ 
+                            ወነገርኩ፡ 
+                            <app>
+                                <lem>ክፍለ፡ ምድር፡</lem>
+                                <rdg wit="#J #H">ክፍለ፡ ምድር፡</rdg>
+                                <rdg wit="#M">ክፍላ፡ ለምድር፡</rdg>
+                            </app> 
+                            ወሰብዓቱ፡ በሐውርተ፡ ኑኆሙ፡ 
                             ወግድሞሙ፡ አብሕርቲሆሙ፡ ወአፍላቲሆሙ፡ ወአህጉራቲሆሙ፡ ወግብሮሙ፡ ለሰብእ፡ እለ፡ የኃድሩ፡ 
-                            <app><lem wit="#J #H">በበበሕውርት፡</lem><rdg wit="#M">በበሕውርት፡</rdg></app> ወዘውስተ፡ ኵሉ፡ ብሔር፡ እምበቍዔታት፡
+                            <app>
+                                <lem>በበበሕውርት፡</lem>
+                                <rdg wit="#J #H">በበበሕውርት፡</rdg>
+                                <rdg wit="#M">በበሕውርት፡</rdg>
+                            </app> 
+                            ወዘውስተ፡ ኵሉ፡ ብሔር፡ እምበቍዔታት፡
                             ወኅሱማት።
                             ወዘከርኩ፡ ዜናሁ፡ ለሙሴ፡ ነቢይ፡ ሰላመ፡ እግዚአብሔር፡ ምስሌሁ፡ ወዘገብረ፡ እግዚአብሔር፡ በእዴሁ፡ እምተአምራት፡ ወመድምማት፡ ወመንኵራት፡ በቅደመ፡ 
                             ፈርዖን፡ ንጉሠ፡ <placeName ref="LOC2804Egypt">ግብጽ፡</placeName> እስከ፡ አውፅኦሙ፡ 
-                            <app><lem wit="#J #H">ለደቂቀ፡</lem><rdg wit="#M"/></app> እስራኤል፡ እምድረ፡ 
+                            <app>
+                                <lem>ለደቂቀ፡</lem>
+                                <rdg wit="#J #H">ለደቂቀ፡</rdg>
+                                <rdg wit="#M"/>
+                            </app>
+                            እስራኤል፡ እምድረ፡ 
                             <placeName ref="LOC2804Egypt">ግብጽ፡ </placeName> ወአብኦሙ፡ ውስተ፡ ምድረ፡ ርስት።
                             ወእምዝ፡ ዘከርኩ፡ ድኅሬሁ፡ ዘከመ፡ ተንሥኡ፡ ነቢያት፡ ወመሳፍንት፡ ወእመኳንንት፡ ወነገሥተ፡ ደቂቀ፡ እስራኤል፡ ዜናሆሙ፡ ወፀብኦሙ፡ እስከ፡ 
-                            <app><lem wit="#J #H">አመ፡</lem><rdg wit="#M"/></app> ሙስናሁ፡ ለቤተ፡ መቅደስ፡ ወመንግሥቶሙ፡ ለሮም፡ ወለፋርስ፡ 
+                            <app>
+                                <lem>አመ፡</lem>
+                                <rdg wit="#J #H">አመ፡</rdg>
+                                <rdg wit="#M"/>
+                            </app>
+                            ሙስናሁ፡ ለቤተ፡ መቅደስ፡ ወመንግሥቶሙ፡ ለሮም፡ ወለፋርስ፡ 
                             ወለካልአኒሆመ። 
                             ወዓዲ፡ ዘከርኩ፡ አስተርእዮቶ፡ ለእግዚእነ፡ ኢየሱስ፡ ክርስቶስ፡ ሎቱ፡ ስብሐት። 
-                            <app><lem wit="#J #H">እስትግቡአ፡</lem><rdg wit="#M">እስትጉቡአ፡</rdg></app> አንሶስዎቶ፡ ውስተ፡ ዓለም፡ ወዘገብረ፡ 
+                            <app>
+                                <lem>እስትግቡአ፡</lem>
+                                <rdg wit="#J #H">እስትግቡአ፡</rdg>
+                                <rdg wit="#M">እስትጉቡአ፡</rdg>
+                            </app>
+                            አንሶስዎቶ፡ ውስተ፡ ዓለም፡ ወዘገብረ፡ 
                             ተአምራተ፡ ወመንክራተ፡ እስከ፡ ጊዜ፡ ዕርገቱ፡ ውስተ፡ ሰማያት። 
                             ወእምዝ፡ ይነግር፡ ድኅሬሁ፡ ዜናሆሙ፡ ለቅዱሳን፡ ሐዋርያት፡ ወለሊቃነ፡ ጳጳሳት፡ ወነገሥተ፡ ክርስቲያን፡ ወእስትጉቡአ፡ ዜናሆሙ፡ ወጸብኦሙ፡ እስከ፡ አስተርአየ፡ ሕጎሙ፡
                             ለተንበላት፡ ርኩሳን፡ ወዘኮነ፡ እምዜናሆሙ፡ ወዘከመ፡ እፎ፡ ነግሡ፡ ዓረብ፡ ወጸንዓ፡ ግብሮሙ፡ ወተሠልጡ፡ ላዕለ፡ ብዙኅ፡ መንግሥታት። 
                             ወዓዲ፡ እምድኅሬሆሙ፡ እመማክርት፡ ወነገሥተ፡ ተንበላት፡ ወኢኀደጉ፡ ምንተኒ። 
-                            <app><lem wit="#J #H">እምእስትግቡእ፡</lem><rdg wit="#M">እምእስትጉቡአን፡</rdg></app> በአምጣነ፡ እክል፡ እስከ፡ አመ፡ 
-                            ነግሠ፡ ንጉሠ፡ ዳኅረ፡ ዘስሙ፡ <app><lem wit="#J #H">ርኩንዲን፡</lem><rdg wit="#M">ርኵንዲን፡</rdg></app> 
-                            <app><lem wit="#M">በይበርስ፡</lem><rdg wit="#H #J">በየበርስ፡</rdg></app> ዝብሂል፡
+                            <app>
+                                <lem>እምእስትግቡእ፡</lem>
+                                <rdg wit="#J #H">እምእስትግቡእ፡</rdg>
+                                <rdg wit="#M">እምእስትጉቡአን፡</rdg>
+                            </app>
+                            በአምጣነ፡ እክል፡ እስከ፡ አመ፡ 
+                            ነግሠ፡ ንጉሠ፡ ዳኅረ፡ ዘስሙ፡ 
+                            <app>
+                                <lem>ርኩንዲን፡</lem>
+                                <rdg wit="#J #H">ርኩንዲን፡</rdg>
+                                <rdg wit="#M">ርኵንዲን፡</rdg>
+                            </app> 
+                            <app>
+                                <lem>በይበርስ፡</lem>
+                                <rdg wit="#M">በይበርስ፡</rdg>
+                                <rdg wit="#H #J">በየበርስ፡</rdg>
+                            </app>
+                            ዝብሂል፡
                             <sic>መአዝንተ፡</sic> ሃይማኖት፡ እግዚአብሔር፡ ያጥፍእ፡ መንግሥቶሙ፡ ለተንበላት፡ ቅሩበ፡ አሜን።
-                            ወሶበ፡ ተከሥተ፡ ዝክረ፡ ዝንቱ፡ ታሪክ፡ ዘውእቱ፡ ሐሳብ፡ <app><lem wit="#H #J">ውእተ፡</lem><rdg wit="#M">ውስተ፡</rdg></app>
+                            ወሶበ፡ ተከሥተ፡ ዝክረ፡ ዝንቱ፡ ታሪክ፡ ዘውእቱ፡ ሐሳብ፡ 
+                            <app>
+                                <lem>ውእተ፡</lem>
+                                <rdg wit="#H #J">ውእተ፡</rdg>
+                                <rdg wit="#M">ውስተ፡</rdg>
+                            </app>
                             ብሔረ፡ ግብጽ፡ ወተሰምዓ፡ ዜናሁ፡ ውስተ፡ ኵሉ፡ አጽናፈ፡ ምድር፡ ወጸሐፍዎ፡ መምህራን፡ ክቡራን።
                             ወረከብኩ፡ እምድኅረዝ፡ ሐሳብ፡ ካልእ፡ ዘውስቴቱ፡ ነገረ፡ መንክር፡ እምዜናሆሙ፡ ለነገሥት፡ ዝንጉዓን፡ ዘውእቶሙ፡ አዘም፡ ኢረከብኩ፡ በዘቀደመ፡ ቀሠምኩ፡ 
                             እምፍሬሆሙ።<!--Not checked #H #J after this phrase (ca. 43 lines)-->
@@ -264,9 +343,24 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                         <label>Discourse on the temporality of the world</label>
                         <note>The following text is taken from <ref type="mss" corresp="BLorient814"/>. Incipit and explicit are
                             compared with <ref type="mss" corresp="FSUor134"/>.</note>
-                        <ab>ነገር፡ በእንተ፡ <app><lem wit="#J">ከዊነ፡</lem><rdg wit="#M"/></app> ዓለም፡ ተጋአዙ፡ በእንተ፡ ፍጥረተ፡ 
-                            <app><lem wit="#M"/><rdg wit="#J">ጥንተ፡</rdg></app> 
-                            ዓለም፡ ወጠቢባንሰ፡ ቦእምኔሆሙ፡ ዘይቤ፡ እስመ፡ ብሉይ፡ ውእቱ፡ ከመ፡ <app><lem wit="#J">ፈጣሪሁ፡</lem><rdg wit="#M">ፈጣሪሆሙ፡</rdg></app>
+                        <ab>ነገር፡ በእንተ፡ 
+                            <app>
+                                <lem>ከዊነ፡</lem>
+                                <rdg wit="#J">ከዊነ፡</rdg>
+                                <rdg wit="#M"/>
+                            </app>
+                            ዓለም፡ ተጋአዙ፡ በእንተ፡ ፍጥረተ፡ 
+                            <app>
+                                <lem/>
+                                <rdg wit="#M"/>
+                                <rdg wit="#J">ጥንተ፡</rdg>
+                            </app> 
+                            ዓለም፡ ወጠቢባንሰ፡ ቦእምኔሆሙ፡ ዘይቤ፡ እስመ፡ ብሉይ፡ ውእቱ፡ ከመ፡ 
+                            <app>
+                                <lem>ፈጣሪሁ፡</lem>
+                                <rdg wit="#J">ፈጣሪሁ፡</rdg>
+                                <rdg wit="#M">ፈጣሪሆሙ፡</rdg>
+                            </app>
                             አልቦቱ፡ ጥንት፡ ወኢተፍጻሜት፡ እስመ፡ ፍጡር፡ ወኢይትፈለጥ፡ እምፈጣሪሁ።
                             ወዓለም፡ ቀዲሙ፡ በከመ፡ ቅድመቱ፡ ለፈጣሪ፡ ልዑል፡ እስመ፡ ኮነ፡ ሥርወ፡ በኀቤሆሙ፡ ኢይትፈለጥ፡ እምጕንዱ።
                             ወዝንቱ፡ ሃይማኖተ፡ አርስጣጣሊስ፡ ወአብያጺሁ።
@@ -315,7 +409,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             ለዝክቱ፡ እመጻሕፍቲሆሙ፡ ወክርስቲያንሰ፡ ጸመው፡ ወጽሕቁ፡ ለአርትዖ፡ ታሪኮሙ፡ ዘውእቱ፡ ሐሳባቲሆሙ፡ ወዘኃለፈ፡ እምአዝማን፡ እመጻሕፍተ፡ ብሊት፡ ወሐዲስ፡ 
                             ወመጻሕፍት፡ እለ፡ ይኍልቁ፡ ሐሳበ፡ ወዘተጠየቀ፡ በኀቤሆሙ፡ ከመ፡ መጠነ፡ እምጊዜ፡ ተፈጥረ፡ አቡነ፡ አዳም፡ ሰላመ፡ እግዚአብሔር፡ ላዕሌሁ፡ ወእስከ፡ ጊዜ፡
                             አስተርአየ፡ እግዚእነ፡ ኢየሱስ፡ ክርስቶስ፡ ሎቱ፡ ስብሐት፡ ፶፻ወ፭፻ ዓመት፡ ወተፈልጦተ፡ ዝንቱ፡ ይነግር፡ በውስተ፡ መካኑ፡ ክሡተ፡ ወብ<unclear>ዩ</unclear>ነ፡ 
-                            <app><lem wit="#M #T">ለአመ፡</lem><rdg wit="#J">ለእመ፡</rdg></app> ሠምረ፡ እግዚአብሔር፡ ልዑል።</ab>
+                            <app>
+                                <lem>ለአመ፡</lem>
+                                <rdg wit="#M #T">ለአመ፡</rdg>
+                                <rdg wit="#J">ለእመ፡</rdg>
+                            </app> 
+                            ሠምረ፡ እግዚአብሔር፡ ልዑል።</ab>
                     </div>
                     <div type="textpart" subtype="part" xml:id="TentaFetrat">
                         <label>Discourse on the commencement of the Creation</label>
@@ -345,7 +444,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             ወፈጠረ፡ እምድር፡ እንስሳ፡ ወአራዊተ፡ ወኵሎ፡ ዘይትሐወስ፡ ዲበ፡ ምድር።
                             ወዓዲ፡ ገብሮ፡ ለእጓለ፡ እመሕያው፡ ወባረኮ፡ ወአብሖ፡ ከመ፡ ይብላዕ፡ እምነ፡ ሐመልማል፡ ወእምነ፡ እንስሳ፡ በዕለት፡ ሳድስ።
                             ይቤ፡ መጽሐፍ፡ ወአዕረፈ፡ እግዚአብሔር፡ እምኵሉ፡ ግብሩ፡ 
-                            <app><lem wit="#M">በዕለት፡</lem><rdg wit="#J">በዕለተ፡</rdg></app> ሳብዕ፡ ወባረካ፡ ወቀደሳ።</ab>
+                            <app>
+                                <lem>በዕለት፡</lem>
+                                <rdg wit="#M">በዕለት፡</rdg>
+                                <rdg wit="#J">በዕለተ፡</rdg>
+                            </app> 
+                            ሳብዕ፡ ወባረካ፡ ወቀደሳ።</ab>
                     </div>
                 </div>
                     
@@ -356,7 +460,13 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                         <ref type="mss" corresp="FSUor134"/>.</note>
                     <div type="textpart" subtype="part" xml:id="Adam">
                         <label>1st Generation: Adam</label>
-                        <ab>ወይቤ፡ ተከለ፡ እግዚአብሔር፡ <app><lem wit="#M">አምላክ፡</lem><rdg wit="#T">አምላከ፡</rdg><rdg wit="#J"/></app>
+                        <ab>ወይቤ፡ ተከለ፡ እግዚአብሔር፡ 
+                            <app>
+                                <lem>አምላክ፡</lem>
+                                <rdg wit="#M">አምላክ፡</rdg>
+                                <rdg wit="#T">አምላከ፡</rdg>
+                                <rdg wit="#J"/>
+                            </app>
                             ገነተ፡ ውስተ፡ ኤዶም፡ ዘመንገለ፡ ጽባሕ፡በምሥራቅ።
                             ወአንበሮ፡ ለእጓለ፡ እመሕያው፡ ህየ፡ ወፈለግ፡ ይወፅእ፡ እምኔሁ፡ ወይትፈለጥ፡ ለ፬ መዓዝነ፡ ዓለም።
                             ስሙ፡ ለ፩ ፈለግ፡ ኤፌሶን፡ ወለዳግም፡ ግዮን፡ ወለሣልስ፡ ጤግሮን፡ ወለራብዕ፡ አፍራጦስ።
@@ -434,7 +544,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             እምተድምርተ፡ ዘርአ፡ ቃየን፡ ቀታሊ።
                             ወረሰዮ፡ ለቃይናን፡ ወልዱ፡ ህየንቴሁ፡ ላዕሌሆሙ፡ ወሞተ፡ በ፱፻፹ወ፭ ዓመት፡ በዕለተ፡ ቀዳም፡ አመ፡ ፭ ለወርኃ፡ ታስሪን፡ ዘውእቱ፡ ወርኃ፡ ጥቅምት፡ በዓመት፡ ፲፻ወ፫፻፵ 
                             እምጥንተ፡ ዓለም፡ ወተቀብረ፡ ውስተ፡ በዓተ፡ መዛግብት፡ ውስተ፡ ደብር፡ ቅዱስ፡ 
-                            <app><lem wit="#M">ወላሐዉ፡</lem><rdg wit="#J">ወሀለዉ፡</rdg></app> ላዕሌሁ፡ ፵ መዓልተ።</ab>
+                            <app>
+                                <lem>ወላሐዉ፡</lem>
+                                <rdg wit="#M">ወላሐዉ፡</rdg>
+                                <rdg wit="#J">ወሀለዉ፡</rdg>
+                            </app>
+                            ላዕሌሁ፡ ፵ መዓልተ።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Qaynan">
@@ -461,8 +576,19 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     
                     <div type="textpart" subtype="part" xml:id="Yared">
                         <label>6th Generation: Jared</label>
-                        <ab><app><lem wit="#M #T">ሳድስ፡</lem><rdg wit="#J">ሣልስ፡</rdg></app> እምአዳም፡ 
-                            <app><lem wit="#J #M">ያሬድ፡</lem><rdg wit="#T">ያሮድ፡</rdg></app> ወልደ፡ መላልኤል፡ መገቦሙ፡
+                        <ab>
+                            <app>
+                                <lem>ሳድስ፡</lem>
+                                <rdg wit="#M #T">ሳድስ፡</rdg>
+                                <rdg wit="#J">ሣልስ፡</rdg>
+                            </app>
+                            እምአዳም፡ 
+                            <app>
+                                <lem>ያሬድ፡</lem>
+                                <rdg wit="#J #M">ያሬድ፡</rdg>
+                                <rdg wit="#T">ያሮድ፡</rdg>
+                            </app>
+                            ወልደ፡ መላልኤል፡ መገቦሙ፡
                             ለሕዝቡ፡ ወመሀሮሙ፡ ሑረተ፡ ሠናየ፡ ወወለዶ፡ ለሄኖኅ፡ እንዘ፡ መዋዕሊሁ፡ ፻፹ወ፪ ዓመት፡ ውእቱኬ፡ በ፲ወ፩፲፳ወ፪ ዓመት፡ እምፍጥረተ፡ ዓለም።
                             ወሐይወ፡ እምድኅረዝ፡ ፰፻ ዓመተ፡ ወበመዋዕሊሁ፡ በዝኃ፡ ውውዓሆሙ፡ ለደቂቀ፡ ቃየን፡ ወአግኃዱ፡ ርኵስና፡ ወዓርገ፡ ውውዓሆሙ፡ ውስተ፡ ደብር።
                             ወሰሚዖሙ፡ ደቂቀ፡ ሴት፡ ተጋብኡ፡ በበይናቲሆሙ፡ እምኔሆሙ፡ ፻ ብእሲ፡ ከመ፡ ይረዱ፡ እምደብር፡ ኀበ፡ ወልደ፡ ቃየን፡ ወከልኦሙ፡ ወአማኅፀኖሙ፡ ወኢሰምዑ፡ ወወረዱ፡
@@ -473,17 +599,38 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             እሙንቱ፡ ተዐደዉ፡ ትእዛዘ፡ አበው፡ ወወረዱ፡ እምደብር፡ ወተደመሩ፡ ኀበ፡ ውሉደ፡ ቃየን፡ ወረኵሱ፡ ቦን።
                             አንትሙኬ፡ ዕቀቡ፡ ንጽሕናክሙ፡ ወኢትረዱ፡ እምደብር፡ ቅዱስ፡ ወባረኮሙ፡ ወረሰየ፡ ላዕሌሆሙ፡ ህየንቴሁ፡ ሄናኅሃ፡ ወልዶ፡ ዘይልህቅ፡ ወሞተ፡ በዕለተ፡ ዐርብ፡ አመ፡ ፲ወ፪ 
                             ለወርኃ፡ ዐዳር፡ ዘውእቱ፡ ወርኃ፡ መጋቢት፡ በዓመት፡ ፲፻ወ፱፻፳ ወ፪ ለፍጥረተ፡ ዓለም።
-                            ወኮነ፡ ኵሉ፡ መዋዕሊሁ፡ ፱፻<app><lem wit="#J">፷</lem><rdg wit="#M #T">፰</rdg></app><!-- better ፹? -->ወ፪ ዓመተ፡ 
-                            ውእቱኬ፡ በ፪፻<app><lem wit="#J">፷</lem><rdg wit="#M #T">፰</rdg></app><!-- better ፹? -->ወ፯ ዓመት፡ እመዋዕለ፡ 
-                            ኖኅ፡ ወቀበርዎ፡ ውስተ፡ በዓተ፡ መዛግብት፡ ወላሐዉ፡ ላዕሌሁ፡ በከመ፡ ልማድ።</ab>
+                            ወኮነ፡ ኵሉ፡ መዋዕሊሁ፡ 
+                            <app>
+                                <lem>፱፻፷ወ፪ ዓመተ፡</lem><!-- better ፱፻፹ወ፪ ዓመተ፡ ? -->
+                                <rdg wit="#J">፱፻፷ወ፪ ዓመተ፡</rdg>
+                                <rdg wit="#M #T">፱፻፰ወ፪ ዓመተ፡</rdg>
+                            </app>
+                            ውእቱኬ፡ 
+                            <app>
+                                <lem>በ፪፻፷ወ፯ ዓመት፡</lem>
+                                <rdg wit="#J">በ፪፻፷ወ፯ ዓመት፡</rdg>
+                                <rdg wit="#M #T">በ፪፻፰ወ፯ ዓመት፡</rdg>
+                            </app><!-- better በ፪፻፹ወ፯ ዓመት፡? -->
+                            እመዋዕለ፡ ኖኅ፡ ወቀበርዎ፡ ውስተ፡ በዓተ፡ መዛግብት፡ ወላሐዉ፡ ላዕሌሁ፡ በከመ፡ ልማድ።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Henok">
                         <label>7th Generation: Enoch</label>
                         <note>Indicated as <foreign xml:lang="gez">ሄኖኅ፡</foreign> or <foreign xml:lang="gez">ሄኖስ፡</foreign>, but not
                             as <foreign xml:lang="gez">ሄኖክ፡</foreign>.</note>
-                        <ab>ሳብዕ፡ እምአዳም፡ <app><lem wit="#M #T">ሄኖኅ፡</lem><rdg wit="#J">ሄኖስ፡</rdg></app> ወልደ፡ 
-                            <app><lem wit="#J #M">ያሬድ፡</lem><rdg wit="#T">ያሮድ፡</rdg></app> ኮነ፡ ጻድቀ፡ ወንጹሐ፡ ወተጋደለ፡ ቅድመ፡
+                        <ab>ሳብዕ፡ እምአዳም፡ 
+                            <app>
+                                <lem>ሄኖኅ፡</lem>
+                                <rdg wit="#M #T">ሄኖኅ፡</rdg>
+                                <rdg wit="#J">ሄኖስ፡</rdg>
+                            </app>
+                            ወልደ፡ 
+                            <app>
+                                <lem>ያሬድ፡</lem>
+                                <rdg wit="#J #M">ያሬድ፡</rdg>
+                                <rdg wit="#T">ያሮድ፡</rdg>
+                            </app>
+                            ኮነ፡ ጻድቀ፡ ወንጹሐ፡ ወተጋደለ፡ ቅድመ፡
                             እግዚአብሔር፡ ገድለ፡ ሠናየ፡ ፈድፋደ፡ ወወለዶ፡ ለማቱሳላ፡ እንዘ፡ መዋዕሊሁ፡ ፻፷ወ፭ ዓመት፡ ወውእቱኬ፡ በዓመት፡ ፲፻ወ፪፻፹ወ፯ ለፍጥረተ፡ ዓለም።
                             ወነበረ፡ እምድኅረዝ፡ ዲበ፡ ምድር፡ እንዘ፡ ይትቀነይ፡ ለእግዚአብሔር፡ በኵሉ፡ ንጽሕ፡ ፪፻ ዓመተ፡ ወኮነ፡ ይስእሎ፡ ለእግዚአብሔር፡ ከመ፡ ያፍልሶ፡ ውስተ፡ ገነት፡ ዘሀሎ፡ 
                             ውስቴቱ፡ አዳም።
@@ -493,7 +640,13 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             አእምሮ፡ ከዋክብት።
                             ወእምዝ፡ ሖረ፡ አድሪስ፡ ነቢይ፡ ኀበ፡ ሄኖክ፡ ወውእቱ፡ አውረደ፡ ላዕሌሁ፡ መጽሐፈ፡ ሕግ፡ ዘዕውቅ፡ ኪያሁ፡ ወአእመረ፡ አእምሮ፡ ዘኆፃ፡ ወአእምሮ፡ ከዋክብት።
                             ይቤ። ወእምድኅረ፡ ዐርገ፡ ሄኖክ፡ ውስተ፡ ሰማይ፡ ተቀንዩ፡ ደቂቀ፡ ሴት፡ ወደቂቀ፡ ቃየን፡ ወተለዉ፡ አማልክተ፡ ባዕድ፡ ወኵሉ፡ በከመ፡ አደሞ፡ ልቡ፡ ይገብር፡ ወተሰጥሙ፡
-                            ውስተ፡ ሙስና፡ <app><lem wit="#M #T">ወተጋሀዱ፡ በርኵስና፡</lem><rdg wit="#J">በርኵስና፡ ወተጋሀዱ፡</rdg></app> ወእኪት።
+                            ውስተ፡ ሙስና፡ 
+                            <app>
+                                <lem>ወተጋሀዱ፡ በርኵስና፡</lem>
+                                <rdg wit="#M #T">ወተጋሀዱ፡ በርኵስና፡</rdg>
+                                <rdg wit="#J">በርኵስና፡ ወተጋሀዱ፡</rdg>
+                            </app>
+                            ወእኪት።
                         </ab>
                     </div>
                     
@@ -503,8 +656,18 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             ፲፻ወ፬፻፸ወ፩ ለፍጥረተ፡ ዓለም፡ ወሐይወ፡ እምድኅረዝ፡ ፯፻፹ወ፪ ዓመተ፡ ወወለደ፡ ውሉደ፡ ብዙኀ።
                             ወሶበ፡ ቀርበ፡ ሞቱ፡ ተጋብኡ፡ ኀቤሁ፡ ላሜሕ፡ ወአኃዊሁ፡ ወውሉዱ፡ ወኖኅ፡ ወልደ፡ ላሜሕ፡ ወውሉዱ፡ ሴም፡ ወካም፡ ወያፌት፡ ወባረከ፡ ላዕሌሆሙ፡ ወሞተ፡ በዕለተ፡ 
                             ዐርብ፡ አመ፡ ፳ወ፩ ለወርኀ፡ አይሉል፡ ዝውእቱ፡ ወርኀ፡ መስከረም፡ እንዘ፡ መዋዕሊሁ፡ ፱፻፷ወ፱ ዓመት።
-                            <app><lem wit="#J">ወውእቱኬ፡</lem><rdg wit="#M #T">ውእቱኬ፡</rdg></app> ለፍጸሜ፡ <app><lem wit="#M #T">፳፻ወ፪፻፶ወ፯</lem><rdg wit="#J"> ፳፻ወ፪፶ወ፯፡</rdg></app> ዓመት፡ ለፍጥረተ፡
-                            ዓለም። 
+                            <app>
+                                <lem>ወውእቱኬ፡</lem>
+                                <rdg wit="#J">ወውእቱኬ፡</rdg>
+                                <rdg wit="#M #T">ውእቱኬ፡</rdg>
+                            </app>
+                            ለፍጸሜ፡ 
+                            <app>
+                                <lem>፳፻ወ፪፻፶ወ፯ ዓመት፡</lem>
+                                <rdg wit="#M #T">፳፻ወ፪፻፶ወ፯ ዓመት፡</rdg>
+                                <rdg wit="#J"> ፳፻ወ፪፶ወ፯፡ ዓመት፡</rdg>
+                            </app>
+                             ለፍጥረተ፡ ዓለም። 
                             ወእመዋዕሊሁ፡ ለኖኅ፡ በ፯፻ ዓመት፡ ወገነዝዎ፡ ወቀበርዎ፡ ወላሐዉ፡ ላዕሌሁ፡ በከመ፡ ልማድ።</ab>
                     </div>
                     
@@ -515,18 +678,44 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             ወሶበ፡ ቀርበ፡ ሞቱ፡ ጸውዖ፡ ለወልዱ፡ ኖኅ፡ ዘይልህቅ፡ ባረከ፡ ላዕሌሁ፡ ወአዘዞ፡ ከመ፡ ይግበር፡ ጽድቀ፡ ቅድመ፡ እግዚአብሔር፡ ወይቤሎ፡ ሶበ፡ ትወርድ፡ እምዝንቱ፡ 
                             ደብር፡ ንሣእ፡ ምስሌከ፡ ሥጋሁ፡ ለአቡነ፡ አዳም፡ ወአዝዞሙ፡ ለውሉድከ፡ ከመ፡ ይቅብርዎ፡ ውስተ፡ <sic>ውስተ፡</sic>ማእከለ፡ ምድር፡ ወይሥርዑ፡ ብእሴ፡
                             ኄረ፡ እምኔሆሙ፡ ወይንበር፡ ኅበ፡ መቃብሪሁ፡ ለመልእክቱ።
-                            ወሞተ፡ <app><lem wit="#M #T">በዕለተ፡</lem><rdg wit="#J">ዕለተ፡</rdg></app> ሐሙስ፡ አመ፡ ፳ወ፩ 
-                            <app><lem wit="#T #J">ለወርኃ፡</lem><rdg wit="#M"></rdg></app> አይሉል፡ 
-                            <app><lem wit="#M">ዘውእቱ፡</lem><rdg wit="#T #J">ዝውእቱ፡</rdg></app> ወርኃ፡ መስከረም፡ በዓመት፡ 
+                            ወሞተ፡ 
+                            <app>
+                                <lem>በዕለተ፡</lem>
+                                <rdg wit="#M #T">በዕለተ፡</rdg>
+                                <rdg wit="#J">ዕለተ፡</rdg>
+                            </app>
+                            ሐሙስ፡ አመ፡ ፳ወ፩ 
+                            <app>
+                                <lem>ለወርኃ፡</lem>
+                                <rdg wit="#T #J">ለወርኃ፡</rdg>
+                                <rdg wit="#M"></rdg>
+                            </app>
+                            አይሉል፡ 
+                            <app>
+                                <lem>ዘውእቱ፡</lem>
+                                <rdg wit="#M">ዘውእቱ፡</rdg>
+                                <rdg wit="#T #J">ዝውእቱ፡</rdg>
+                            </app>
+                            ወርኃ፡ መስከረም፡ በዓመት፡ 
                             ፳፻ወ፪፻፶ወ፩ ለፍጥረተ፡ ዓለም። 
                             እንዘ፡ መዋዕሊሁ፡ ፯፻ወ፸ወ፯ ዓመት፡ ወውእቱኬ፡ ለፍጻሜ፡ ፭፻፺ወ፭ ዓመት፡ እመዋዕሊሁ፡ ለኖኅ፡ 
-                            <app><lem wit="#T #J">ወልዱ።</lem><rdg wit="#M"/></app> 
+                            <app>
+                                <lem>ወልዱ።</lem>
+                                <rdg wit="#T #J">ወልዱ።</rdg>
+                                <rdg wit="#M"/>
+                            </app> 
                             ወገነዝዎ፡ ወቀበርዎ፡ ውስተ፡ በዓተ፡ መዛግብት፡ ወላሐዉ፡ ላዕሌሁ፡ በከመ፡ ልማድ።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Noh">
                         <label>10th Generation: Noah</label>
-                        <ab>ዐሥር፡ እምአዳም፡ ኖኅ፡ ወልደ፡ ላሜሕ፡ <app><lem wit="#T #M">ኮነ፡</lem><rdg wit="#J"/></app> ብእሴ፡ ኄረ፡ 
+                        <ab>ዐሥር፡ እምአዳም፡ ኖኅ፡ ወልደ፡ ላሜሕ፡ 
+                            <app>
+                                <lem>ኮነ፡</lem>
+                                <rdg wit="#T #M">ኮነ፡</rdg>
+                                <rdg wit="#J"/>
+                            </app> 
+                            ብእሴ፡ ኄረ፡ 
                             ወንጹሐ፡ ወሖረ፡ በቅድመ፡ እግዚአብሔር፡ ሑረተ፡ ሠናየ፡ በኵሉ፡ ጽድቅ፡ ወንጽሕ፡ ወፈሪሃ፡ እግዚአብሔር።
                             ፭፻ ዓመት፡ እመዋዕሊሁ፡ ወለዶ፡ ለሴም፡ ወልዱ፡ ዘይልሕቅ።
                             ወእምድኅሬሁ፡ ለካም፡ ወእምድኅሬሁ፡ ለያፌት፡ ወእቱኬ፡ በፍጻሜ፡ ፳፻ወ፩፻፶ወ፯ ዓመት፡ ለፍጥረተ፡ ዓለም፡ ወኢተርፈ፡ ውስተ፡ ደብር፡ ዘእንበለ፡ ኖኅ፡ ወብእሲቱ፡ 
@@ -575,8 +764,18 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     
                     <div type="textpart" subtype="part" xml:id="Sem">
                         <label>11th Generation: Shem</label>
-                        <ab>፲ወ፩ እምአዳም፡ ሴም፡ <app><lem wit="#T #J">ወልደ፡</lem><rdg wit="#M">ወልዱ፡</rdg></app> ኖኅ፡ ወለዶ፡
-                            <app><lem wit="#M #T">ለአርፋክስድ።</lem><rdg wit="#J">ለአርፋክደድ፡</rdg></app> 
+                        <ab>፲ወ፩ እምአዳም፡ ሴም፡ 
+                            <app>
+                                <lem>ወልደ፡</lem>
+                                <rdg wit="#T #J">ወልደ፡</rdg>
+                                <rdg wit="#M">ወልዱ፡</rdg>
+                            </app>
+                            ኖኅ፡ ወለዶ፡
+                            <app>
+                                <lem>ለአርፋክስድ።</lem>
+                                <rdg wit="#M #T">ለአርፋክስድ።</rdg>
+                                <rdg wit="#J">ለአርፋክደድ፡</rdg>
+                            </app> 
                             እምድኅረ፡ አይኅ፡ እንዘ፡ መዋዕሊሁ፡ ፻፷ወ፯ ዓመት፡ ወእምድኅረዝ፡ ሐይወ፡ ፭፻ ዓመተ።
                             ወኮነ፡ ኵሉ፡ መዋዕሊሁ፡ ፯፻፷ወ፯ ዓመት።
                             ይቤ፡ ተዘከረ፡ ሴም፡ ትእዛዘ፡ አቡሁ፡ ሥጋሁ፡ ለአዳም፡ ወአብጽሖ፡ ለመልከ፡ ጼዴቅ፡ ወልደ፡ ፋሌቅ።
@@ -588,8 +787,13 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             ወተመይጠ፡ ሴም፡ ወእለ፡ ምስሌሁ፡ ወዜነዉ፡ ከመ፡ መልከ፡ ጼዴቅ፡ ተኃጥአ፡ በውስተ፡ ፍኖት፡ ወኀዘኑ፡ በእንቲአሁ። 
                             ወሞተ፡ ሴም፡ በወርኃ፡ አይሉል፡ በዕለተ፡ ዐርብ፡ ዘውእቱ፡ ወርኃ፡ መስከረም፡ ለፍጻሜ፡ ፳፻ወ፯፻ወ፶ወ፰ ለፍጥረተ፡ ዓለም፡ ወገነዝዎ፡ ወቀበርዎ፡ ወላሐዉ፡ ላዕሌሁ፡ 
                             በከመ፡ ልማድ።
-                            ወትርጓሜሁሰ፡ ለጎልጎታ፡ ይቤ፡ ካልእ፡ መጽሐፍ፡ እስመ፡ መካን፡ ዘተቀብረ፡ ውስቴቱ፡ አዳም፡ ስሙ፡ ጎልጎታ፡ ወተሰምየ፡ እምድኅረ፡ ተቀብረ፡ ውስቴቱ፡ ቀራንዮ፡ እስመ፡
-                            ቦቱ፡ <app><lem wit="#M">ተቀብረት፡</lem><rdg wit="#T">ተቀብረ፡</rdg></app> ርእሱ፡ ለአዳም፡ ምስለ፡ ሥጋሁ።
+                            ወትርጓሜሁሰ፡ ለጎልጎታ፡ ይቤ፡ ካልእ፡ መጽሐፍ፡ እስመ፡ መካን፡ ዘተቀብረ፡ ውስቴቱ፡ አዳም፡ ስሙ፡ ጎልጎታ፡ ወተሰምየ፡ እምድኅረ፡ ተቀብረ፡ ውስቴቱ፡ ቀራንዮ፡ እስመ፡ ቦቱ፡ 
+                            <app>
+                                <lem>ተቀብረት፡</lem>
+                                <rdg wit="#M">ተቀብረት፡</rdg>
+                                <rdg wit="#T">ተቀብረ፡</rdg>
+                            </app> 
+                            ርእሱ፡ ለአዳም፡ ምስለ፡ ሥጋሁ።
                             ሰላመ፡ እግዚአብሔር፡ ላዕሌሁ።</ab>
                     </div>
                     
@@ -599,7 +803,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             ወውእቱኬ፡ በዓመት፡ ፳፻ወ፫፻፺ወ፫ ለፍጥረተ፡ ዓለም።
                             ወሐይወ፡ እምድኅረዝ፡ ፫፻ወ፫ ዓመተ።
                             ወኵሉ፡ መዋዕሊሁ፡ ፬፻፴ወ፰ ዓመተ፡ ወሞተ፡ በወርኃ፡ ኔሳን፡ ዘውእቱ፡ 
-                            <app><lem wit="#T">በወርኃ፡</lem><rdg wit="#M">ወርኃ፡</rdg></app> ሚያዝያ፡ በዓመት፡ ፳፻ወ፯፻ወ፺ ለፍጥረተ፡ ዓለም።</ab>
+                            <app>
+                                <lem>በወርኃ፡</lem>
+                                <rdg wit="#T">በወርኃ፡</rdg>
+                                <rdg wit="#M">ወርኃ፡</rdg>
+                            </app>
+                            ሚያዝያ፡ በዓመት፡ ፳፻ወ፯፻ወ፺ ለፍጥረተ፡ ዓለም።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Qaynan2">
@@ -617,7 +826,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     <div type="textpart" subtype="part" xml:id="Sala">
                         <label>14th Generation: Shelah</label>
                         <ab>፲ወ፬ እምአዳም፡ ሳላ፡ ወልደ፡ ቃይናን፡ ወሐይወ፡ ፻ወ፴ ዓመተ፡ ወወለዶ፡ 
-                            <app><lem wit="#M">ለእቤር፡</lem><rdg wit="#T">ለዕቤር፡</rdg></app> ወውእቱኬ፡ በዓመት፡ ፳፻ወ፯፻፭ወ፫ ለፍጥረተ፡ ዓለም።
+                            <app>
+                                <lem>ለእቤር፡</lem>
+                                <rdg wit="#M">ለእቤር፡</rdg>
+                                <rdg wit="#T">ለዕቤር፡</rdg>
+                            </app> 
+                            ወውእቱኬ፡ በዓመት፡ ፳፻ወ፯፻፭ወ፫ ለፍጥረተ፡ ዓለም።
                             ወሐይወ፡ እምድኅረዝ፡ ፫፻ወ፫ ዓመተ፡ ወኵሉ፡ መዋዕሊሁ፡ ፬፻፴ወ፫ ዓመት፡ ወሞተ፡ በወርኃ፡ አዳር፡ ዘውእቱ፡ መጋቢት፡ ለፍጻሜ፡ ፳፻፱፻፶ወ፯ ዓመት፡ ለፍጥረተ፡ 
                             ዓለም።</ab>
                     </div>
@@ -626,8 +840,18 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                         <label>15th Generation: Eber</label>
                         <div type="textpart" subtype="part" xml:id="EberLife">
                             <label>Life and language of Eber, dimensions of the tower of Babel</label>
-                            <ab>፲ወ፭ እምአዳም፡ አቤር፡ <app><lem wit="#M #T">ወልደ፡</lem><rdg wit="#J">ወልዶ፡</rdg></app>
-                                <app><lem wit="#M #T">ሳላ፡</lem><rdg wit="#J">ሶላ፡</rdg></app> ሐይወ፡ ፻፴ወ፬ ዓመተ፡ ወወለዶ፡ ለፋሌቅ፡ በዓመት፡
+                            <ab>፲ወ፭ እምአዳም፡ አቤር፡ 
+                                <app>
+                                    <lem>ወልደ፡</lem>
+                                    <rdg wit="#M #T">ወልደ፡</rdg>
+                                    <rdg wit="#J">ወልዶ፡</rdg>
+                                </app>
+                                <app>
+                                    <lem>ሳላ፡</lem>
+                                    <rdg wit="#M #T">ሳላ፡</rdg>
+                                    <rdg wit="#J">ሶላ፡</rdg>
+                                </app>
+                                ሐይወ፡ ፻፴ወ፬ ዓመተ፡ ወወለዶ፡ ለፋሌቅ፡ በዓመት፡
                                 ፳፻ወ፯፻፹ወ፯ ለፍጥረተ፡ ዓለም።
                                 ወሐይወ፡ እምድኅረዝ፡ ፫፻፴ወ፯ ዓመተ፡ ወኵሉ፡ መዋዕሊሁ፡ ፬፻፷ወ፬ ዓመት።
                                 ወዝንቱ፡ እቤር፡ ውእቱ፡ አቡሆሙ፡ ለእብራውያን፡ ወተናገረ፡ ውእቱ፡ ወውሉዱ፡ በልሳነ፡ እብራውያን፡ 
@@ -1192,8 +1416,19 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                                 <ref type="mss" corresp="FSUor134"/> and <ref type="mss" corresp="EMDA232"/>.</note>
                             <ab>አቤር፡ ፲ወ፭፡ እምነ፡ አዳም፡ ዘዘከርናሁ፡ ቅድመ፡ እስመ፡ በመዋዕሊሁ፡ ተሐንጸ፡ ማኅፈድ፡ ወኮነ፡ ልሳኑ፡ እብራይስጥ። <gap reason="ellipsis"/>
                                 ወበመዋዕሊሁ፡ ለአቤር፡ በወርኃ፡ 
-                                <app><lem wit="#T">ከፉን፡</lem><rdg wit="#H">ክፉን፡</rdg><rdg wit="#J">ካፉን፡</rdg></app> ዳግማይ፡
-                                <app><lem wit="#T">በ፴፻ወ፬፻፲ወ፯</lem><rdg wit="#H #J">በ፴፻ወ፩፻፲ወ፯</rdg></app> ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
+                                <app>
+                                    <lem>ከፉን፡</lem>
+                                    <rdg wit="#T">ከፉን፡</rdg>
+                                    <rdg wit="#H">ክፉን፡</rdg>
+                                    <rdg wit="#J">ካፉን፡</rdg>
+                                </app>
+                                ዳግማይ፡
+                                <app>
+                                    <lem>በ፴፻ወ፬፻፲ወ፯</lem>
+                                    <rdg wit="#T">በ፴፻ወ፬፻፲ወ፯</rdg>
+                                    <rdg wit="#H #J">በ፴፻ወ፩፻፲ወ፯</rdg>
+                                </app>
+                                ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
                         </div>
                     </div>
                     
@@ -1203,39 +1438,85 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                             <ref type="mss" corresp="FSUor40"/>, <ref type="mss" corresp="FSUor134"/> and 
                             <ref type="mss" corresp="EMDA232"/>.</note>
                         <ab>፲ወ፮ ፋሌቅ፡ ወልደ፡ አቤር፡ <gap reason="ellipsis"/>
-                            ወሞተ፡ በወርኃ፡ <app><lem wit="#T">ኤሎን፡</lem><rdg wit="#H #J">ኢሎን፡</rdg></app> በ፴፻፳ወ፯ ዓመት፡ እምፍጥረተ፡
-                            ዓለም።</ab>
+                            ወሞተ፡ በወርኃ፡ 
+                            <app>
+                                <lem>ኤሎን፡</lem>
+                                <rdg wit="#T">ኤሎን፡</rdg>
+                                <rdg wit="#H #J">ኢሎን፡</rdg>
+                            </app>
+                            በ፴፻፳ወ፯ ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Ragew">
                         <label>17th Generation: Reu</label>
                         <ab>፲ወ፯ ራግው፡ ወልደ፡ ፋሌቅ፡ <gap reason="ellipsis"/>
-                            <app><lem wit="#J #T">ሞተ፡</lem><rdg wit="#H">ወሞተ፡</rdg></app> 
-                            <app><lem wit="#H #T">ራግው፡</lem><rdg wit="#J">ራግዉ፡</rdg></app> 
-                            በወርኃ፡ <app><lem wit="#T">ኔሳን፡</lem><rdg wit="#H #J">ኒሳን፡</rdg></app> በ፴፻፷ወ፯ ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
+                            <app>
+                                <lem>ሞተ፡</lem>
+                                <rdg wit="#J #T">ሞተ፡</rdg>
+                                <rdg wit="#H">ወሞተ፡</rdg>
+                            </app> 
+                            <app>
+                                <lem>ራግው፡</lem>
+                                <rdg wit="#H #T">ራግው፡</rdg>
+                                <rdg wit="#J">ራግዉ፡</rdg>
+                            </app> 
+                            በወርኃ፡ ኒሳን፡ በ፴፻፷ወ፯ ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Sargw">
                         <label>18th Generation: Serug</label>
-                        <ab>፲ወ፰፡ <app><lem wit="#H #T">ሴሮሕ፡</lem><rdg wit="#J">ሴሮኅ፡</rdg></app> ወልደ፡ 
-                            <app><lem wit="#H #T">ራግው፡</lem><rdg wit="#J">ራግዉ፡</rdg></app> <gap reason="ellipsis"/>
-                            ወሞተ፡ በወርኃ፡ <app><lem wit="#J #T">አዴር፡</lem><rdg wit="#H">አዳር፡</rdg></app> በ፴፻ወ፪፻፺ወ፱ ዓመት፡ እምፍጥረተ፡ 
+                        <ab>፲ወ፰፡ 
+                            <app>
+                                <lem>ሴሮሕ፡</lem>
+                                <rdg wit="#H #T">ሴሮሕ፡</rdg>
+                                <rdg wit="#J">ሴሮኅ፡</rdg>
+                            </app> 
+                            ወልደ፡ 
+                            <app>
+                                <lem>ራግው፡</lem>
+                                <rdg wit="#H #T">ራግው፡</rdg>
+                                <rdg wit="#J">ራግዉ፡</rdg>
+                            </app>
+                            <gap reason="ellipsis"/> ወሞተ፡ በወርኃ፡ 
+                            <app>
+                                <lem>አዴር፡</lem>
+                                <rdg wit="#J #T">አዴር፡</rdg>
+                                <rdg wit="#H">አዳር፡</rdg>
+                            </app>
+                            በ፴፻ወ፪፻፺ወ፱ ዓመት፡ እምፍጥረተ፡ 
                             ዓለም።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Nakor">
                         <label>19th Generation: Nahor</label>
                         <ab>፲ወ፱ ናኮር፡ ወልደ፡ 
-                            <app><lem wit="#H">ሴሮሕ፡</lem><rdg wit="#T">ሲሮሕ፡</rdg><rdg wit="#J">ሴሮኅ፡</rdg></app> 
-                            <gap reason="ellipsis"/> ወሞተ፡ ናኮር፡ በወርኃ፡ ተሙዝ፡ በ፴፻ወ፫፻፸ወ፯ ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
+                            <app>
+                                <lem>ሴሮሕ፡</lem>
+                                <rdg wit="#H">ሴሮሕ፡</rdg>
+                                <rdg wit="#T">ሲሮሕ፡</rdg>
+                                <rdg wit="#J">ሴሮኅ፡</rdg>
+                            </app> 
+                            <gap reason="ellipsis"/> 
+                            ወሞተ፡ ናኮር፡ በወርኃ፡ ተሙዝ፡ በ፴፻ወ፫፻፸ወ፯ ዓመት፡ እምፍጥረተ፡ ዓለም።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Tara">
                         <label>20th Generation - Terah</label>
                         <div type="textpart" subtype="part" xml:id="TaraLife">
                             <label>On the Life of Terah</label>
-                            <ab>፳ ታራ፡ <app><lem wit="#H #T">ሐይወ፡</lem><rdg wit="#J">ወሐይወ፡</rdg></app> ፻ ዓመተ፡ ወወለዶ፡ ለአብርሃም፡
-                                በሀገረ፡ <app><lem wit="#J #T">ከርሣን፡</lem><rdg wit="#H">ክርሣን፡</rdg></app> <gap reason="ellipsis"/>
+                            <ab>፳ ታራ፡ 
+                                <app>
+                                    <lem>ሐይወ፡</lem>
+                                    <rdg wit="#H #T">ሐይወ፡</rdg>
+                                    <rdg wit="#J">ወሐይወ፡</rdg>
+                                </app>
+                                ፻ ዓመተ፡ ወወለዶ፡ ለአብርሃም፡ በሀገረ፡ 
+                                <app>
+                                    <lem>ከርሣን፡</lem>
+                                    <rdg wit="#J #T">ከርሣን፡</rdg>
+                                    <rdg wit="#H">ክርሣን፡</rdg>
+                                </app>
+                                <gap reason="ellipsis"/> 
                                 ወሞተ፡ ታራ፡ በከራን፡ በወርኃ፡ ኢሉን፡ በ፴፻ወ፬፻፡ ወ፷፡ ወ፫ እምፍጥረተ፡ ዓለም።</ab>
                         </div>
                         <div type="textpart" subtype="part" xml:id="Faridon">
@@ -1249,57 +1530,176 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     <div type="textpart" subtype="part" xml:id="Abreham">
                         <label>21st Generation: Abraham</label>
                         <ab>፳ወ፩ አብርሃም፡ ፍቁረ፡ እግዚአብሔር፡ ኮኑ፡ ያመልክ፡ 
-                            <app><lem wit="#T">እግዚአብሔር፡</lem><rdg wit="#J #H">ለእግዚአብሔር፡</rdg></app> ወኢተቀንየ፡ ለአማልክተ፡ አሕዛብ። 
-                            <gap reason="ellipsis"/>ወእምድኅረ፡ ዝንቱ፡ መዋዕል፡ ነግሠት፡ ሳምሪን፡ ፵ወ፪ ዓመተ፡ ላዕለ፡ ሀገረ፡ እስያ፡ ወአህጉረ፡ ብዙኃ፡
-                            <app><lem wit="#T">እምነ፡ ሳም፡</lem><rdg wit="#J">ስምሪን፡</rdg></app> ወሐነጸት፡ በሐይቀ፡ 
-                            <app><lem wit="#T">ኤፍራጥስ፡</lem><rdg wit="#J">ኤፍራስጥ፡</rdg></app> ኀቢ፡ መንበዝ፡ 
-                            <app><lem wit="#T">ቀዳሚት፡</lem><rdg wit="#J">ቀዳሚ፡</rdg></app> ወሐነጸት፡ ውስቴቱ፡ ቤተ፡ ለጣዖት፡ ወአቀመት፡ ውስቴቱ፡ 
+                            <app>
+                                <lem>እግዚአብሔር፡</lem>
+                                <rdg wit="#T">እግዚአብሔር፡</rdg>
+                                <rdg wit="#J #H">ለእግዚአብሔር፡</rdg>
+                            </app>
+                            ወኢተቀንየ፡ ለአማልክተ፡ አሕዛብ። 
+                            <gap reason="ellipsis"/>
+                            ወእምድኅረ፡ ዝንቱ፡ መዋዕል፡ ነግሠት፡ ሳምሪን፡ ፵ወ፪ ዓመተ፡ ላዕለ፡ ሀገረ፡ እስያ፡ ወአህጉረ፡ ብዙኃ፡
+                            <app>
+                                <lem>እምነ፡ ሳም፡</lem>
+                                <rdg wit="#T">እምነ፡ ሳም፡</rdg>
+                                <rdg wit="#J">ስምሪን፡</rdg>
+                            </app>
+                            ወሐነጸት፡ በሐይቀ፡ 
+                            <app>
+                                <lem>ኤፍራጥስ፡</lem>
+                                <rdg wit="#T">ኤፍራጥስ፡</rdg>
+                                <rdg wit="#J">ኤፍራስጥ፡</rdg>
+                            </app>
+                            ኀቢ፡ መንበዝ፡ 
+                            <app>
+                                <lem>ቀዳሚት፡</lem>
+                                <rdg wit="#T">ቀዳሚት፡</rdg>
+                                <rdg wit="#J">ቀዳሚ፡</rdg>
+                            </app>
+                            ወሐነጸት፡ ውስቴቱ፡ ቤተ፡ ለጣዖት፡ ወአቀመት፡ ውስቴቱ፡ 
                             ፸ ዕደወ፡ እመነ፡ ካህናት፡</ab>
                     </div><!-- #H ወተቀብረ፡ በሀገረ፡ ከርሣን። -->
                     
                     <div type="textpart" subtype="part" xml:id="Yeshaq">
                         <label>22nd Generation: Isaac</label>
-                        <ab>፳ወ፪ ወሶበ፡ ኮኖ፡ ለይስሐቅ፡ ወልደ፡ አብርሃም፡ <app><lem wit="#T">፵ ዓመተ፡</lem><rdg wit="#J"/></app> ሖረ፡ ገብረ፡ አቡሁ፡
-                            ሀገረ፡ ካራን፡  <!-- #H ወነግሠ፡ ካልኡ፡ በመዋዕለ፡ ይስሐቅ፡ ዘውእቱ፡ ፳ወ፪ እምአዳም፡ ዘከመ፡ ጸሐፈ፡ ዘርናሖር። --><gap reason="ellipsis"/>
+                        <!-- #H ወነግሠ፡ ካልኡ፡ በመዋዕለ፡ ይስሐቅ፡ ዘውእቱ፡ ፳ወ፪ እምአዳም፡ ዘከመ፡ ጸሐፈ፡ ዘርናሖር። -->
+                        <ab>፳ወ፪ ወሶበ፡ ኮኖ፡ ለይስሐቅ፡ ወልደ፡ አብርሃም፡ 
+                            <app>
+                                <lem>፵ ዓመተ፡</lem>
+                                <rdg wit="#T">፵ ዓመተ፡</rdg>
+                                <rdg wit="#J"/>
+                            </app>
+                            ሖረ፡ ገብረ፡ አቡሁ፡ ሀገረ፡ ካራን፡  
+                            <gap reason="ellipsis"/>
                             ወሞተ፡ ሶቤሃ፡ ወተጋብኡ፡ መላህቅተ፡ ሀገር፡ ሠራዊቱ፡ ወአንገሡ፡ ወልዶ፡ ልካህን፡ ህየንቲሁ፡ ወገብአ፡ ውእቱ፡ ብእሲ፡ ዘአመክነያ፡ ላዕለ፡ 
-                            <app><lem wit="#H #T">መሐን፡</lem><rdg wit="#J">መሃን፡</rdg></app> ኀበ፡ ንጉሥ፡ 
-                            <app><lem wit="#T">ስሕርያር፡</lem><rdg wit="#J">ሰሕርያር፡</rdg><rdg wit="#H">ሰህርያር፡</rdg></app> 
-                            <app><lem wit="#J #T">ወአይድዖ፡</lem><rdg wit="#H">ወአይድአ፡</rdg></app> በዘገብረ፡ 
-                            <app><lem wit="#J #T">ወተፈሥሖ።</lem><rdg wit="#H">ወተፈሥሐ።</rdg></app> 
-                            <app><lem wit="#H #J">በእንተዝ፡ ፍሥሐ፡</lem><rdg wit="#T"/></app> ብዙኃ፡ ወወሀቦ፡ 
-                            <app><lem wit="#T">ዘአሰፈዎ።</lem><rdg wit="#H #J">ዘአሰራዎ።</rdg></app></ab>
+                            <app>
+                                <lem>መሐን፡</lem>
+                                <rdg wit="#H #T">መሐን፡</rdg>
+                                <rdg wit="#J">መሃን፡</rdg>
+                            </app>
+                            ኀበ፡ ንጉሥ፡ 
+                            <app>
+                                <lem>ስሕርያር፡</lem>
+                                <rdg wit="#T">ስሕርያር፡</rdg>
+                                <rdg wit="#J">ሰሕርያር፡</rdg>
+                                <rdg wit="#H">ሰህርያር፡</rdg>
+                            </app> 
+                            <app>
+                                <lem>ወአይድዖ፡</lem>
+                                <rdg wit="#J #T">ወአይድዖ፡</rdg>
+                                <rdg wit="#H">ወአይድአ፡</rdg>
+                            </app>
+                            በዘገብረ፡ 
+                            <app>
+                                <lem>ወተፈሥሖ።</lem>
+                                <rdg wit="#J #T">ወተፈሥሖ።</rdg>
+                                <rdg wit="#H">ወተፈሥሐ።</rdg>
+                            </app> 
+                            <app>
+                                <lem>በእንተዝ፡ ፍሥሐ፡</lem>
+                                <rdg wit="#H #J">በእንተዝ፡ ፍሥሐ፡</rdg>
+                                <rdg wit="#T"/>
+                            </app>
+                            ብዙኃ፡ ወወሀቦ፡ 
+                            <app>
+                                <lem>ዘአሰፈዎ።</lem>
+                                <rdg wit="#T">ዘአሰፈዎ።</rdg>
+                                <rdg wit="#H #J">ዘአሰራዎ።</rdg>
+                            </app>
+                        </ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Yaqob">
                         <label>23rd Generation: Jacob</label>
-                        <ab>፳ወ፫ እምአዳም፡ ያዕቆብ፡ ወልደ፡ ይስሐቅ፡ ወልደ፡ አብርሃም፡ <gap reason="ellipsis"/>
-                            ወነግሠ፡ እምድኅሬሁ፡ ወልዱ፡ <app><lem wit="#T">አስፈድያር፡</lem><rdg wit="#H #J">አስፊድያር፡</rdg></app> 
-                            ፸ወ፩ ዓመተ። <app><lem wit="#J #T"/><rdg wit="#H">ወሣልሱ፡ በመዋዕለ፡ ያዕቆብ፡ ዘውእቱ፡</rdg></app>
+                        <ab>፳ወ፫ እምአዳም፡ ያዕቆብ፡ ወልደ፡ ይስሐቅ፡ ወልደ፡ አብርሃም፡ 
+                            <gap reason="ellipsis"/>
+                            ወነግሠ፡ እምድኅሬሁ፡ ወልዱ፡ 
+                            <app>
+                                <lem>አስፈድያር፡</lem>
+                                <rdg wit="#T">አስፈድያር፡</rdg>
+                                <rdg wit="#H #J">አስፊድያር፡</rdg>
+                            </app> 
+                            ፸ወ፩ ዓመተ። 
+                            <app>
+                                <lem/>
+                                <rdg wit="#J #T"/>
+                                <rdg wit="#H">ወሣልሱ፡ በመዋዕለ፡ ያዕቆብ፡ ዘውእቱ፡</rdg>
+                            </app>
                         </ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Lewi">
                         <label>24th Generation: Levi</label>
-                        <ab>፳ወ፬ እምአዳም፡ ሌዊ፡ ወልደ፡ ያዕቆብ፡ <gap reason="ellipsis"/>
+                        <ab>፳ወ፬ እምአዳም፡ ሌዊ፡ ወልደ፡ ያዕቆብ፡ 
+                            <gap reason="ellipsis"/>
                             ወተጋብኡ፡ ምኳንንተ፡ መንግሥቱ። ወአንግሥዎ፡ ላዕሌሆሙ፡ ለወልዱ፡ 
-                            <app><lem wit="#T">አፍዶን።</lem><rdg wit="#J">አብዶን።</rdg><rdg wit="#H">ዋህዶን። ወራብዑ፡ በዘመነ፡ ሌዊ።</rdg></app></ab>
+                            <app>
+                                <lem>አፍዶን።</lem>
+                                <rdg wit="#T">አፍዶን።</rdg>
+                                <rdg wit="#J">አብዶን።</rdg>
+                                <rdg wit="#H">ዋህዶን። ወራብዑ፡ በዘመነ፡ ሌዊ።</rdg>
+                            </app>
+                        </ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Qaat">
                         <label>25th Generation: Kohath</label>
-                        <ab>፳ወ፭ እምአዳም፡ ቃዓት፡ ወልደ፡ ሌዊ፡ ሐይወ፡ ፷ ዓመተ፡ ወወለዶ፡ ለእንበረም፡ <gap reason="ellipsis"/>
-                            ወኮነት፡ <app><lem wit="#H">ኵላ፡</lem><rdg wit="#J #T">ኵሉ፡</rdg></app> መዋዕለ፡ መንግሥቱ፡ ርትዕተ፡ ወሞተ፡ እንዘ፡
-                            መዋዕሊሁ፡ ፹ወ፯ <app><lem wit="#J #T">ዓመት።</lem><rdg wit="#H">ዓመተ።</rdg></app></ab>
+                        <ab>፳ወ፭ እምአዳም፡ ቃዓት፡ ወልደ፡ ሌዊ፡ ሐይወ፡ ፷ ዓመተ፡ ወወለዶ፡ ለእንበረም፡ 
+                            <gap reason="ellipsis"/>
+                            ወኮነት፡ 
+                            <app>
+                                <lem>ኵላ፡</lem>
+                                <rdg wit="#H">ኵላ፡</rdg>
+                                <rdg wit="#J #T">ኵሉ፡</rdg>
+                            </app>
+                            መዋዕለ፡ መንግሥቱ፡ ርትዕተ፡ ወሞተ፡ እንዘ፡
+                            መዋዕሊሁ፡ ፹ወ፯ 
+                            <app>
+                                <lem>ዓመት።</lem><!-- Decide for one and delete the other readings -->
+                                <rdg wit="#J #T">ዓመት።</rdg>
+                                <rdg wit="#H">ዓመተ።</rdg>
+                            </app>
+                        </ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Anbaran">
                         <label>26th Generation: Amram</label>
-                        <ab>፳ወ፮ እምአዳም፡ <app><lem wit="#T">እንበራን፡</lem><rdg wit="#J">እንቦራን፡</rdg><rdg wit="#H">እንበረም፡</rdg></app>
-                            <app><lem wit="#H #J">ወልደ፡</lem><rdg wit="#T">ወልዶ፡</rdg></app> 
-                            <app><lem wit="#H #J">ቃዓት፡</lem><rdg wit="#T">ቃዐት፡</rdg></app> እምነገደ፡ ሌዊ።
-                            <app><lem wit="#T"/><rdg wit="#J">አውሰበ፡</rdg><rdg wit="#H">አወሰበ፡</rdg></app>
-                            <app><lem wit="#T"/><rdg wit="#H #J">እምእዋልደ፡ ሌዊ።</rdg></app> <gap reason="ellipsis"/>
-                            ወነግሠ፡ እምድኅሬሁ፡ ወልዱ፡ <app><lem wit="#J #T">ስምካር፡</lem><rdg wit="#H">ሰምካር፡</rdg></app> ፸ወ፯ ዓመተ።</ab>
+                        <ab>፳ወ፮ እምአዳም፡ 
+                            <app>
+                                <lem>እንበራን፡</lem>
+                                <rdg wit="#T">እንበራን፡</rdg>
+                                <rdg wit="#J">እንቦራን፡</rdg>
+                                <rdg wit="#H">እንበረም፡</rdg>
+                            </app>
+                            <app>
+                                <lem>ወልደ፡</lem>
+                                <rdg wit="#H #J">ወልደ፡</rdg>
+                                <rdg wit="#T">ወልዶ፡</rdg>
+                            </app> 
+                            <app>
+                                <lem>ቃዓት፡</lem>
+                                <rdg wit="#H #J">ቃዓት፡</rdg>
+                                <rdg wit="#T">ቃዐት፡</rdg>
+                            </app> 
+                            እምነገደ፡ ሌዊ።
+                            <app>
+                                <lem/>
+                                <rdg wit="#T"/>
+                                <rdg wit="#J">አውሰበ፡</rdg>
+                                <rdg wit="#H">አወሰበ፡</rdg>
+                            </app>
+                            <app>
+                                <lem/>
+                                <rdg wit="#T"/>
+                                <rdg wit="#H #J">እምእዋልደ፡ ሌዊ።</rdg>
+                            </app> 
+                            <gap reason="ellipsis"/>
+                            ወነግሠ፡ እምድኅሬሁ፡ ወልዱ፡ 
+                            <app>
+                                <lem>ስምካር፡</lem>
+                                <rdg wit="#J #T">ስምካር፡</rdg>
+                                <rdg wit="#H">ሰምካር፡</rdg>
+                            </app> 
+                            ፸ወ፯ ዓመተ።</ab>
                     </div>
                     
                     <div type="textpart" subtype="part" xml:id="Muse">
@@ -1318,7 +1718,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                                 <ref type="mss" corresp="EMML21">ʾAddis ʾAbabā, Manbara Lǝʿul Qǝddus Mārqos, EMML 21, fols 20r-21v</ref> and
                                 <ref type="mss" corresp="EMML192">Collegeville, Hill Museum and Manuscript Library, MS EMML no. 192, fol. 14r</ref>.</note>
                             <ab>
-                                ወበውእቱ፡ መዋዕል፡ ተፃብኡ፡ ሰብአ፡ ኵሳ፡ ዘውእቶሙ፡ ሰብአ፡ ኢትዮጵያ፡ ምስለ፡ ሰብአ፡ ግብጽ፡ <app><lem>ወአመዝበሩ፡</lem><rdg wit="#H">ወአዝበሩ፡</rdg></app> ብሔሮሙ። 
+                                ወበውእቱ፡ መዋዕል፡ ተፃብኡ፡ ሰብአ፡ ኵሳ፡ ዘውእቶሙ፡ ሰብአ፡ ኢትዮጵያ፡ ምስለ፡ ሰብአ፡ ግብጽ፡ 
+                                <app>
+                                    <lem>ወአመዝበሩ፡</lem>
+                                    <rdg wit="#H">ወአዝበሩ፡</rdg>
+                                </app>
+                                ብሔሮሙ። 
                                 ወሜጥዎ፡ ለማየ፡ ተከዜ፡ ኀበ፡ ካልእ፡ ፍኖት፡ ከመ፡ ኢየሩጽ፡ ለሀገሮሙ፡ እስመ፡ ምጽአተ፡ ማዮሙ፡ እምኢትዮጵያ።
                                 ወእምድኅረዝ፡ አምከርዎ፡ ሰብእ፡ ለንጉሠ፡ ግብጽ፡ ከመ፡ ይፈንዎ፡ ለሙሴ፡ ያፅብዖሙ፡ ለሰብአ፡ ኢትዮጵያ፡ ወይቤሎሙ፡ ኦሆ። 
                                 ወይቤልዎ፡ ኦሙሴ፡ እስመ፡ አእመርከ፡ ኵሎ፡ ዘመጽአ፡ ላዕሌነ፡ እምኢትዮጵያውያን፡ ወከመዝ<supplied reason="omitted" resp="CH">፡</supplied>
@@ -1354,25 +1759,82 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                     
                     <div type="textpart" subtype="part" xml:id="Iyasu">
                         <label>28th Generation: Joshua</label>
-                        <ab>፳ወ፰ እምአዳም፡ <app><lem wit="#H">ኢያሱ፡</lem><rdg wit="#J">ዘኢያሱ፡</rdg></app> ወልደ፡ ነዊ። 
-                            <gap reason="ellipsis"/> ወዓዲ፡ ከሠታ፡ ወነግሠ፡ ዲቤሃ፡ ወቀተለ፡ ንጉሣ፡ ወለውሉዳ፡ ወኵሉ፡ ዘውስቴታ፡ እምዘርአ፡ አፍሪዶን፡ ወዓዲ፡ ሖረ፡
+                        <ab>፳ወ፰ እምአዳም፡ 
+                            <app>
+                                <lem>ኢያሱ፡</lem>
+                                <rdg wit="#H">ኢያሱ፡</rdg>
+                                <rdg wit="#J">ዘኢያሱ፡</rdg>
+                            </app> 
+                            ወልደ፡ ነዊ። 
+                            <gap reason="ellipsis"/> 
+                            ወዓዲ፡ ከሠታ፡ ወነግሠ፡ ዲቤሃ፡ ወቀተለ፡ ንጉሣ፡ ወለውሉዳ፡ ወኵሉ፡ ዘውስቴታ፡ እምዘርአ፡ አፍሪዶን፡ ወዓዲ፡ ሖረ፡
                             ኀበ፡ ሠምረ፡ ቀንድ፡ ወገብረ፡ ከማሁ፡ ወዐበየት፡ መንግሥቱ፡ ወበዝኁ፡ ሠራዊቱ፡ ወአሠነየ፡ ለመርዔቱ፡ ወአብዝኃ፡ ፍትሐ፡ ላዕሌሆሙ።</ab>
                     </div><!-- explicit according to #J; different from #H -->
                     
                     <div type="textpart" subtype="part" xml:id="Finhos">
                         <label>29th Generation: Phinehas</label>
                         <ab>፳ወ፱ እምአዳም፡ 
-                            <app><lem wit="#T">ፊናሐስ፡</lem><rdg wit="#J">ፈንሖስ፡</rdg><rdg wit="#H">ፈንሐስ፡</rdg></app> 
-                            <app><lem wit="#T">ወልደ፡ አልዐዛር፡</lem><rdg wit="#J">ወልደ፡ አልዓዛር፡</rdg><rdg wit="#H">ወልደአልዓዘር፡</rdg></app>
-                            <app><lem wit="#T">ወልደ፡ አሮን፡</lem><rdg wit="#H #J"/></app> ኰነኖሙ፡ ለእስራኤል፡ ፳ወ፭ ዓመተ። 
+                            <app>
+                                <lem>ፊናሐስ፡</lem>
+                                <rdg wit="#T">ፊናሐስ፡</rdg>
+                                <rdg wit="#J">ፈንሖስ፡</rdg>
+                                <rdg wit="#H">ፈንሐስ፡</rdg>
+                            </app> 
+                            <app>
+                                <lem>ወልደ፡ አልዐዛር፡</lem>
+                                <rdg wit="#T">ወልደ፡ አልዐዛር፡</rdg>
+                                <rdg wit="#J">ወልደ፡ አልዓዛር፡</rdg>
+                                <rdg wit="#H">ወልደአልዓዘር፡</rdg>
+                            </app>
+                            <app>
+                                <lem>ወልደ፡ አሮን፡</lem>
+                                <rdg wit="#T">ወልደ፡ አሮን፡</rdg>
+                                <rdg wit="#H #J"/>
+                            </app> 
+                            ኰነኖሙ፡ ለእስራኤል፡ ፳ወ፭ ዓመተ። 
                             <gap reason="ellipsis"/>
-                            <app><lem wit="#T">አስተርዳ፡</lem><rdg wit="#J">ወአስተርዳ፡</rdg><rdg wit="#H"></rdg></app>
-                            <app><lem wit="#T">ወአምዕዕዎሙ፡</lem><rdg wit="#J">ወአምዕፅዎ፡</rdg></app> ለእግዚአብሔር፡ 
-                            <app><lem wit="#T">ወኃደጉ፡</lem><rdg wit="#J">ወኅደጉ፡</rdg></app> አምልኮቶ፡ 
-                            <app><lem wit="#T">ወተምዕዐ፡</lem><rdg wit="#J">ወተምዕዓ፡</rdg></app> እግዚአብሔር፡ ላዕሌሆሙ፡ ወአግብኦሙ፡
-                            <app><lem wit="#T"/><rdg wit="#J">እግዚአብሔር፡</rdg></app> ውስተ፡ እዴሁ፡
-                                <app><lem wit="#J #T">ለኵሳ፡ አርስቴም፡ ረሲዕ፡</lem><rdg wit="#H">ለኵሰ፡ አርለቲም።</rdg></app> ዘትርጓሜሁ፡ 
-                                <app><lem wit="#T">ዓማፄ፡</lem><rdg wit="#J">ዓሜፄ፡</rdg></app> ዓማፅያን።</ab>
+                            <app>
+                                <lem>አስተርዳ፡</lem>
+                                <rdg wit="#T">አስተርዳ፡</rdg>
+                                <rdg wit="#J">ወአስተርዳ፡</rdg>
+                                <rdg wit="#H"/>
+                            </app>
+                            <app>
+                                <lem>ወአምዕዕዎሙ፡</lem>
+                                <rdg wit="#T">ወአምዕዕዎሙ፡</rdg>
+                                <rdg wit="#J">ወአምዕፅዎ፡</rdg>
+                            </app>
+                            ለእግዚአብሔር፡ 
+                            <app>
+                                <lem>ወኃደጉ፡</lem>
+                                <rdg wit="#T">ወኃደጉ፡</rdg>
+                                <rdg wit="#J">ወኅደጉ፡</rdg>
+                            </app> 
+                            አምልኮቶ፡ 
+                            <app>
+                                <lem>ወተምዕዐ፡</lem>
+                                <rdg wit="#T">ወተምዕዐ፡</rdg>
+                                <rdg wit="#J">ወተምዕዓ፡</rdg>
+                            </app>
+                            እግዚአብሔር፡ ላዕሌሆሙ፡ ወአግብኦሙ፡
+                            <app>
+                                <lem/>
+                                <rdg wit="#T"/>
+                                <rdg wit="#J">እግዚአብሔር፡</rdg>
+                            </app>
+                            ውስተ፡ እዴሁ፡
+                                <app>
+                                    <lem>ለኵሳ፡ አርስቴም፡ ረሲዕ፡</lem>
+                                    <rdg wit="#J #T">ለኵሳ፡ አርስቴም፡ ረሲዕ፡</rdg>
+                                    <rdg wit="#H">ለኵሰ፡ አርለቲም።</rdg>
+                                </app>
+                            ዘትርጓሜሁ፡ 
+                                <app>
+                                    <lem>ዓማፄ፡</lem>
+                                    <rdg wit="#T">ዓማፄ፡</rdg>
+                                    <rdg wit="#J">ዓሜፄ፡</rdg>
+                                </app>
+                            ዓማፅያን።</ab>
                     </div><!-- #H ወአግብኦሙ፡ ውስተ፡ እዴሁ፡ ለኵሰ፡ አርለቲም። ዘበትርጓሜሁ፡ ዓሜፄ፡ አማፅያን።-->
                     
                     <div type="textpart" subtype="part" xml:id="KusaSenaim">
