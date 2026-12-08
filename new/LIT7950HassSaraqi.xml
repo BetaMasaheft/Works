@@ -6,6 +6,10 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <fileDesc>
             <titleStmt>
                 <title xml:lang="gez" xml:id="t1">ሐሳበ፡ ሠራቂ፡</title>
+                <title xml:lang="gez" corresp="#t1" type="normalized">Ḥassāba śarāqi (general record)</title>
+                <title xml:lang="en" corresp="#t1">Calculation of a thief</title>
+                <title xml:lang="am" xml:id="t1">ሐሳበ፡ ሌባ፡</title>
+                <title xml:lang="am" corresp="#t1" type="normalized">Ḥassāba lebā</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="CH"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -30,7 +34,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <profileDesc>
             <creation/>
             <abstract>
-                <p/>
+                <p>General record for brief divinatory tracts, which are indicated as <foreign xml:lang="gez">Ḥassāba śarāqi</foreign> or
             </abstract>
             <textClass>
                 <keywords>
@@ -43,15 +47,24 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             <langUsage>
                 <language ident="en">English</language>
                 <language ident="gez">Gǝʿǝz</language>
+                <language ident="am">Amharic</language>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-07">Created stub</change>
+            <change who="CH" when="2026-12-07">Created record</change>
+            <change who="CH" when="2026-12-08">Expanded record</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
-            <div type="bibliography"/><!---->
+            <div type="bibliography">
+                <listRelation>
+                    <relation name="ecrm:CLP46i_may_form_part_of" active="LIT7950HassSaraqi" passive="LIT5048Hassabat"/>
+                </listRelation>
+                <listBibl>
+                    <bibl><ptr target="bm:Abreha1949Hatata"/><citedRange unit="item">82</citedRange></bibl>
+                </listBibl>
+            </div>
         </body>
     </text>
 </TEI>
