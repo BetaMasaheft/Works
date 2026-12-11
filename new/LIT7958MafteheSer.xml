@@ -5,7 +5,9 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="gez" xml:id="t1">ጸሎተ፤ መፍትሔ፤ ሥራይ፤ ወጽላወጊ፤</title>
+                <title xml:lang="gez" xml:id="t1">ጸሎተ፡ መፍትሔ፡ ሥራይ፡ ወጽላወጊ፡</title>
+                <title xml:lang="gez" corresp="#t1" type="normalized">Ṣalota maftəḥe śərāy wa-Ṣəlāwagi</title>
+                <title xml:lang="en" corresp="#t1">Prayer to loosen charms and Ṣəlāwagi</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="CH"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -30,12 +32,14 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <profileDesc>
             <creation/>
             <abstract>
-                <p/>
+                <p>Magic prayer of the Maftəḥe-śərāy-type for breaking spells and for protection against the demon Ṣəlāwagi employing ʾasmāt.</p>
             </abstract>
             <textClass>
                 <keywords>
                     <term key="ChristianLiterature"/>
                     <term key="Magic"/>
+                    <term key="demon"/>
+                    <term key="Asmat"/>
                 </keywords>
             </textClass>
             <langUsage>
@@ -44,12 +48,29 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-11">Created stub</change>
+            <change who="CH" when="2026-12-11">Created record</change>
+            <change when="2026-12-11" who="CH">Expanded record</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
-            <div type="bibliography"/><!---->
+            <div type="edition">
+                <div type="textpart" subtype="incipit" xml:lang="gez">
+                    <note>The following incipit is taken from <ref type="mss" corresp="BAVet128"/> according to the catalogue description in 
+                        <bibl><ptr target="bm:GrebTiss1935Codices"/><citedRange unit="item">128, 1</citedRange><citedRange unit="page">504</citedRange></bibl>.</note>
+                    <ab>በስመ፡ አብ፡ <gap reason="ellipsis"/> ጸሎተ፤ መፍትሔ፤ ሥራይ፤ ወጽላወጊ፤ አስማተ፤ ካህናት፤ ወዲያቆናት፤ <sic>ወመነኩሴ፡</sic> አስማተ፡ ሥራይ፡ ዘቅማንት፡ ጁር፡ አቅጁር፡ ሽር፤ ተአሽር፤ ኝኝር፤
+                        ኝኞሆር፤ አቅፋጅር፤ ዲስጢ፤ ፑር፤ ፑረር፤ ሹሹር፤ ሹር፤ ኝኝር፤ ዲስዲር፤ እሉ፤ እሙንቱ፤ ሥራይ፤ ኢትቅረቡ፤ እንዘ፤ ይትፈታሕ፤ ሥራይ፤</ab>
+                </div>
+            </div>
+            <div type="bibliography">
+                <listBibl type="secondary">
+                    <bibl>
+                        <ptr target="bm:GrebTiss1935Codices"/>
+                        <citedRange unit="item">128</citedRange>
+                        <citedRange unit="page">504–519</citedRange>
+                    </bibl>
+                </listBibl>
+            </div>
         </body>
     </text>
 </TEI>
