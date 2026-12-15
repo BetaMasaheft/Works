@@ -5,7 +5,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="gez" xml:id="t1">Maṣḥafa ḥǝgg wa-śǝrʿāt za-nagaśt</title>
+                <title xml:lang="gez" xml:id="t1">መጽሐፈ፡ ሕግ፡ ወሥርዓት፡ ዘነገሥት፡</title>
+                <title xml:lang="gez" corresp="#t1" type="normalized">Maṣḥafa ḥǝgg wa-śǝrʿāt za-nagaśt</title>
+                <title xml:lang="en" corresp="#t1">Book of the Law and Order of the kings</title>
+                <title xml:lang="gez" xml:id="t2">ሕገ፡ ወሥርዓተ፡ መንግሥት፡</title>
+                <title xml:lang="gez" corresp="#t2" type="normalized">Ḥǝgg wa-śǝrʿāt mangǝśta</title>
+                <title xml:lang="en" corresp="#t2">Book of the Law and Order of the kings</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="CH"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -43,12 +48,29 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </langUsage>
         </profileDesc>
         <revisionDesc>
-            <change who="CH" when="2026-12-11">Created stub</change>
+            <change who="CH" when="2026-12-11">Created record</change>
+            <change when="2026-12-16" who="CH">Expanded record according to issue #3455</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
-            <div type="bibliography"/><!---->
+            <div type="edition">
+                <note>The following incipit is taken from the manuscript <ref type="mss" corresp="ANLcr6"/>
+                    according to the catalogue description in <bibl><ptr target="bm:Strelcyn1976Catalogue"/><citedRange unit="item">6</citedRange>
+                        <citedRange unit="page">21</citedRange></bibl> .</note>
+                <ab> በስመ፡ <gap reason="ellipsis"/> ንጸሕፍ፡ ዘንተ፡ ሕገ፡ ወሥርዓተ፡ ቤተ፡ መንግሥት፡ ዘወፅአ፡ እምኢየሩሳሌም፡ ምስለ፡ ዕብነ፡ ሐኪም፡ ወልደ፡ ሰሎሞን።
+                    ዘው<supplied reason="omitted" resp="PRS8999Strelcyn">እቱ</supplied>፡ ምኒልክ፡ ፩ ምዕ<supplied reason="omitted" resp="PRS8999Strelcyn">ራፍ</supplied>። 
+                    ወሶበ፡ ነግሥ፡ በጽሐ፡ ኀበ፡ ብሔረ፡ አክሱም፡ እንዘ፡ ይፄዓን፡ ፈረሰ፡ ወይመልሕ፡ ሰይፈ። እንዘ፡ ይበትክ፡ አውታረ፡ ፈትል፡ ዘገብረት፡ ብእሲቱ፡ በዓልተ፡ ሕግ።</ab>
+            </div>
+            <div type="bibliography">
+                <listBibl type="secondary">
+                    <bibl>
+                        <ptr target="bm:Strelcyn1976Catalogue"/>
+                        <citedRange unit="item">6</citedRange>
+                        <citedRange unit="page">21</citedRange>
+                    </bibl>
+                </listBibl>
+            </div>
         </body>
     </text>
 </TEI>
