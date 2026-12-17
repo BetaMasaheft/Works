@@ -5,7 +5,11 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="gez" xml:id="t1">A History of Narga (version of a legal nature)</title>
+                <title xml:lang="gez" xml:id="t1">ዜና፡ ናርጋ፡</title>
+                <title type="normalized" xml:lang="gez" corresp="#t1">Zenā Nārgā (version of a legal nature)</title>
+                <title xml:lang="en" corresp="#t1">A History of Nārgā</title>
+                <title type="supplied" xml:lang="gez" xml:id="t2" >ዜና፡ ናርጋ፡ ሥላሴ፡</title>
+                <title type="normalized" xml:lang="gez" corresp="#t2">Zenā Nārgā Śǝllāse</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="NV"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -21,7 +25,9 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 </availability>
             </publicationStmt>
             <sourceDesc>
-                <p/>
+                <listWit>
+                    <witness corresp="BNFabb47"/>
+                </listWit>
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
@@ -34,7 +40,9 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
             </abstract>
             <textClass>
                 <keywords>
+                    <term key="ChristianLiterature"/>
                     <term key="HistoryAndHistoriography"/>
+                    <term key="MonasticLiterature"/>
                 </keywords>
             </textClass>
             <langUsage>
@@ -44,13 +52,19 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         </profileDesc>
         <revisionDesc>
             <change who="NV" when="2026-12-01">Created stub</change>
+            <change when="2026-12-17" who="NV">Developed the description</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <div type="bibliography">
+                <listBibl type="secondary">
+                    <bibl><ptr target="bm:2008BoscTiesseIles"/>
+                        <citedRange unit="page">228</citedRange></bibl>
+                </listBibl>
                 <listRelation>
-                    <relation name="lawd:hasAttestation" active="LIT7945ZenaNargaC" passive=""/>
+                    <relation name="saws:isVersionOf" active="LIT7945ZenaNargac" passive="LIT2624ZenaNa">
+                        <desc>Zenā Nārgā (version of a legal nature) is a version of Zenā Nārgā</desc></relation>
                 </listRelation>
             </div><!---->
         </body>

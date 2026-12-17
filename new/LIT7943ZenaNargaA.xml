@@ -5,7 +5,11 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title xml:lang="gez" xml:id="t1">A History of Narga (long version)</title>
+                <title xml:lang="gez" xml:id="t1">ዜና፡ ናርጋ፡</title>
+                <title type="normalized" xml:lang="gez" corresp="#t1">Zenā Nārgā (long version)</title>
+                <title xml:lang="en" corresp="#t1">A History of Nārgā</title>
+                <title type="supplied" xml:lang="gez" xml:id="t2" >ዜና፡ ናርጋ፡ ሥላሴ፡</title>
+                <title type="normalized" xml:lang="gez" corresp="#t2">Zenā Nārgā Śǝllāse</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="NV"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -21,7 +25,10 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
                 </availability>
             </publicationStmt>
             <sourceDesc>
-                <p/>
+                    <listWit>
+                        <witness corresp="BNFabb108"></witness>
+                        <witness corresp="BNFabb181"></witness>
+                    </listWit>
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
@@ -30,11 +37,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         <profileDesc>
             <creation/>
             <abstract>
-                <p/>
-            </abstract>
+                <p>A History of Nārgā narrates the story of the <placeName ref="LOC4970NargaS">Nārgā Śǝllāse</placeName> church, founded in <date notBefore="1737" notAfter="1738">1737/1738 CE</date> by <persName ref="PRS2682BerhanM"><roleName type="title">ʾǝtege</roleName> Mǝntǝwwāb</persName>, see  <bibl><ptr target="bm:2008BoscTiesseIles"/><citedRange unit="page">201–207</citedRange></bibl>.  This record stands for a long version of the text.</p></abstract>
             <textClass>
                 <keywords>
+                    <term key="ChristianLiterature"/>
                     <term key="HistoryAndHistoriography"/>
+                    <term key="MonasticLiterature"/>
                 </keywords>
             </textClass>
             <langUsage>
@@ -44,15 +52,40 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
         </profileDesc>
         <revisionDesc>
             <change who="NV" when="2026-12-01">Created stub</change>
+            <change when="2026-12-17" who="NV">Developed the description</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
             <div type="bibliography">
+                <listBibl type="editions">
+                    <bibl><ptr target="bm:Guidi1905RaccontoNarga"/><citedRange unit="page">237–260</citedRange></bibl>
+                </listBibl>
+                    <listBibl type="translation">
+                        <bibl><ptr target="bm:Euringer1933Narga"/><citedRange unit="page">281–311</citedRange></bibl>
+                        <bibl><ptr target="bm:Euringer1935Narga"/><citedRange unit="page">105–162</citedRange></bibl>
+                        <bibl><ptr target="bm:1999RaineriNarga"/><citedRange unit="page">211–218</citedRange></bibl>
+                </listBibl>
+                <listBibl type="secondary">
+                    <bibl><ptr target="bm:2008BoscTiesseIles"/>
+                        <citedRange unit="page">228</citedRange></bibl>
+                </listBibl>
                 <listRelation>
-                    <relation name="lawd:hasAttestation" active="LIT7943ZenaNargaA" passive=""/>
+                    <relation name="saws:isVersionOf" active="LIT7943ZenaNargaA" passive="LIT2624ZenaNa">
+                    <desc>Zenā Nārgā (long version) is a version of Zenā Nārgā</desc></relation>
+                    <relation name="saws:isLongerVersionOf" active="LIT7943ZenaNargaA" passive="LIT7944ZenaNargaB"></relation>
                 </listRelation>
-            </div><!---->
+            </div>
+            <div type="edition">
+                <note>The following text is taken from <bibl><ptr target="bm:Guidi1905RaccontoNarga"></ptr><citedRange unit="page">237, 260</citedRange></bibl> .</note>
+                <div type="textpart" subtype="incipit">
+                    <ab xml:lang="gez">ንጽሕፍ፡ ዜና፡ ለንጉሥነ፡ ኢያሱ፡ ወንግሥትነ፡ ወለተ፡ ጊዮርጊስ። ኀበ፡ አገበረነ፡ ተድላ፡ ኂሩቶሙ፡ እስመ፡ ኢሀለወ፡ ንጉሥ፡ ከመ፡ ኢያሱ፡ እንበለ፡ ቈስጠንጢኖስ፡ ወኢሀለወት፡ ንግሥት፡ ከመ፡ ወለተ፡ ጊዮርጊስ፡ እንበለ፡ እሌኒ።</ab> </div>
+                <div type="textpart" subtype="explicit">
+                    <note>The following explicit is taken from <ref type="mss" corresp="BNFabb108"/></note>
+                    <ab xml:lang="gez">ወበእንተዝ፡ ኢኈለቍናሆሙ፡ ምስለ፡ ካህናት፡ ሶበ፡ ተጽሕፋ፡ ቀዳሚ፡ ፩ድኅረ፡ ፩በበዕብሬቶሙ፡ ትእምርተ፡ ክብረ፡ በዓልኒ፡ ወመምህር፡ ውእቱ፡ ሰንደቅ፡ ምስለ፡ በትር፡ ወዲባግ፡ ዘታሕቴሁ፡ ያጽንዑ፡ እሉ፡ ፫ዘውእቶሙ፡ ሩፋኤል፡ ወልደ፡ ልዑል፡ ነቢየ፡ ልዑል፡ በበዕብሬቶሙ፡ አስበ፡ ፃማሆሙሰ፡ ከመ፡ እለ፡ አስምዑ፡ ጥብጣቤ፡ ዘሐብል።
+                    </ab>
+                </div>
+            </div>
         </body>
     </text>
 </TEI>
