@@ -4,7 +4,7 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
     <teiHeader xml:base="https://betamasaheft.eu/">
         <fileDesc>
             <titleStmt>
-                <title xml:lang="en" xml:id="t1">Interpretation of Jewish alphabet</title>
+                <title xml:lang="en" xml:id="t1">Treatise on the spiritual meanings of the Hebrew Letters</title>
                 <editor role="generalEditor" key="AB"/>
                 <editor key="DE"/>
                 <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -20,7 +20,11 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
                 </availability>
             </publicationStmt>
             <sourceDesc>
-                <p/>
+                <listWit>
+                    <witness corresp="EEKM001"/>
+                    <witness corresp="EMIP01990"/>
+                    <witness corresp="IVorlov20"/>
+                </listWit>
             </sourceDesc>
         </fileDesc>
         <encodingDesc>
@@ -38,19 +42,34 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
             </abstract>
             <textClass>
                 <keywords>
-                    <term key="Other"/>
+                    <term key="ChristianLiterature"/>
+                    <term key="Commentary"/>
+                    <term key="Vocabulary"/>
                 </keywords>
             </textClass>
             <langUsage><language ident="en">English</language></langUsage>
         </profileDesc>
         <revisionDesc>
             <change who="DE" when="2018-06-21">Created entity</change>
+            <change who="DN" when="2026-12-19">revised the record</change>
         </revisionDesc>
     </teiHeader>
     <text xml:base="https://betamasaheft.eu/">
         <body>
-            <div type="bibliography"/>
-         <!---->
+            <div type="bibliography">
+                <listRelation>
+                    <relation name="lawd:hasAttestation" active="LIT7964HebrewLetters" passive="EEKM001"/>
+                </listRelation>
+            </div>           
+            <div type="edition" xml:lang="gez" subtype="incipit">
+                <note>This edition is based on <ref type="mss" corresp="EEMK001"/>, fol. 171va.</note>
+                <ab>
+                    አሌፍ፡ ኍላቄሁ፡ ፳ወ፪ ይተረጐም፡ በ፳ወ፪ግብራት፡ ፍጡራን፡ 
+                    ከመ፡ ፍካሬ፡ ኵሉ፡ ዘሰሎሞን፡ አይሁዳዊ፡ በዕብራይስጢ፡ ዘተረጐመ፨ አሌፍ፡ ብሂል፡ ፩እግዚአብሔር፡
+                    አምላክ፡ ዘኢይሁብ፡ አምላክናሁ፡ ለባዕድ፡ ዓዲ፡ አነ፡ አቡከ፨ ቤት፡ ብሂል፡ አነ፡ እግዚአብሔር፡ ቤትከ፡ ዘተኃድር፡ ቦቱ፡ 
+                    እስራኤል፡ ወልድየ፡ አንተ፡ ወልድየ፨ ጋሜል፡ ብሂል፡ ሀበኒ፡ እግዚኦ፡ ጽድቀ፡ ወሣህለ፡ ወምሕረተ፡  
+                </ab>
+            </div>                
         </body>
     </text>
 </TEI>
