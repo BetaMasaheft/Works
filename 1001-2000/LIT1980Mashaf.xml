@@ -4,7 +4,9 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
    <teiHeader xml:base="https://betamasaheft.eu/">
       <fileDesc>
          <titleStmt>
-            <title xml:id="t1">Maṣḥafa č̣awātā śǝgāwi wa-manfasāwi</title>
+            <title xml:id="t1">መጽሐፈ፡ ጨዋታ፡ ሥጋዊ፡ ወመንፈሳዊ፡</title>
+            <title xml:lang="gez" corresp="#t1" type="normalized">Maṣḥafa č̣awātā śǝgāwi wa-manfasāwi</title>
+            <title xml:lang="en" corresp="#t1">Book of Secular and Spiritual Diversions</title>
             <author>Zannab</author>
             <editor role="generalEditor" key="AB"/>
             <funder>Akademie der Wissenschaften in Hamburg</funder>
@@ -25,6 +27,12 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
             <p>Work of the literatures of Ethiopia and Eritrea</p>
             <p>A TEI file converted from the ETHIO-authority google spreadsheet</p>
          </sourceDesc>
+         <sourceDesc>
+            <listWit>
+               <witness type="external" corresp="https://gallica.bnf.fr/ark:/12148/btv1b52500289f"/>
+               <witness corresp="ESmr35"/>
+            </listWit>
+         </sourceDesc>
       </fileDesc>
       <encodingDesc>
          <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="https://raw.githubusercontent.com/BetaMasaheft/Documentation/master/prefixDef.xml">
@@ -34,18 +42,68 @@ type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI
          </xi:include>
       </encodingDesc>
       <profileDesc>
-         <langUsage><language ident="en">English</language></langUsage>
+         <langUsage><language ident="en">English</language><language ident="gez">Gǝʿǝz</language><language ident="am">Amharic</language></langUsage>
+         <abstract>
+            <p>This text is believed to be one of the earliest secular works written in Amharic, marking the beginning of Amharic literature. 
+               It is divided into two main parts: one devoted to secular matters and the other to spiritual matters.
+               It is replete with proverbs and aphorisms, and shows signs of Western influence. 
+               The autograph manuscript is kept at the Museum am Rothenbaum Kulturen und Künste der Welt in Hamburg (no. 142, <bibl><ptr target="bm:Six1994VOHD6"/><citedRange>333–336</citedRange>  </bibl>).</p>
+         </abstract>
+         <textClass>
+            <keywords scheme="#ethioauthlist">
+               <term key="AmharicLiterature"/>
+               <term key="MoPe"/>
+               <term key="Philosophy"></term>
+               <term key="Religion"></term>
+            </keywords>
+         </textClass>
       </profileDesc>
       <revisionDesc>
          <change who="PL" when="2016-03-21"> Created file from google
             spreadsheet </change>
          <change who="ES" when="2016-02-09">CREATED: text record</change>
          <change who="JK" when="2024-11-25">Updated transcription</change>
+         <change when="2026-12-17" who="MK">added title in Geez, abstract, witnesses, keywords, bibliography</change>
       </revisionDesc>
    </teiHeader>
    <text xml:base="https://betamasaheft.eu/">
       <body>
-         <ab/>
+         <div type="bibliography">
+            <listRelation>
+               <relation name="saws:isAttributedToAuthor" active="LIT1980Ma" passive="PRS10603Zannab"/>
+            </listRelation>
+            <listBibl type="secondary">
+               <bibl>
+                  <ptr target="bm:Aklilu2003Chawata"/>
+               </bibl>
+            </listBibl>
+            <listBibl type="editions">
+               <bibl>
+                  <ptr target="bm:Zannab1964Chawata"/>
+               </bibl>
+            </listBibl>
+            <div type="edition">
+               <note>The introduction is taken from <ref type="mss" corresp="ESmr035"/>. 
+                  The incipits of Č̣awātā śǝgāwi and Č̣awātā manfasāwi is taken from <bibl><ptr target="bm:Zannab1964Chawata"/></bibl></note>
+               <div type="textpart" xml:id="Introduction">
+                  <label>Introduction</label>
+                  <ab>በስመ፡  <gap reason="ellipsis" resp="MK"/> መጽሐፈ፡ ጨዋታ፡ ሥጋዊ፡ መንፈሳዊ፡ በአብና፡ በወልድ፡ በመንፈስ፡ ቅዱስም፡ ስም፡ አምኜ፡ ፩አምላክ፡ ብዬ። እጀምራለሁ፡
+                     ለዛቲ፡ መጽሐፍ፡ ዘጸሐፈ፡ ወዘደረሰ፡ ዘንብ፡ ኢትዮጵያዊ። ዘደረሰ፡ እምድኅረ፡ ልደቱ፡ ለእግዚእነ፡ በ፲ወ፰፻፶ወ፮ተ፡ ውስተ፡ ብሔረ፡ ሂመኖ፡ በደብረ፡ መቅደላ፡ በመንግሥተ፡ ቴዎድሮስ፡
+                     ኢትዮጵያዊ። ለብልሐተኞች፡ ለተማሮችም፡ ይኸን፡ መጽሐፍ፡ ለሚመለከት፡ ሰው፡ ሁሉ፡ የሥም፡ የነፍስም፡ ጥበብ፡ ከርሱ፡ አይቀርምና፡ ይህ፡ ግን፡ መቅደም፡ ነው።</ab>
+               </div>
+               <div type="textpart" xml:id="ChawataSegawi">
+                  <label>Secular Diversions</label>
+                  <ab>መጽሐፈ፡ ጨዋታ፡ ሥጋዊ። ክፍል፡ ፩። እግዚብሔር፡ እስቲሻር፡ ሚካኤል፡ እስቲ፡ ሞት፡ ምነው፡ በኖርሁኝ። ገብርኤል፡ ሲያንቀላፋ፤ ሩፋኤል፡ ሲደክም፡ ሐሰተኛ፡ ዲያብሎስ፡ ንስሐ፡ ይገባል።
+                  ክረምት፡ ሲመጣ፡ ሰማይ፡ እንዲከብድ፤ የጠሉትም፡ ሰው፡ ሲመጣ፡ እንደዚያ፡ ይከብዳል። ዘመትር፡ የሚያጋድል፡ አህያ፡ ተሸክሞ፟፡ መሄድ፡ ይሻላል።</ab>
+               </div>
+               <div type="textpart" xml:id="ChawataManfasawi">
+                  <label>Spiritual Diversions</label>
+                  <ab>መጽሐፈ፡ ጨዋታ፡ መንፈሳዊ። ክፍል፡ ፩። ቅቤ፡ ለመጽሐፍ፡ ዘመዱ፡ አይደለም፤ መጽሐፍ፡ ግን፡ ለሰው፡ ቅቤ፡ ነው፤ አታክልት፡ ሆኖ፡ ካላፈራ፤ ሰው፡ ሆኖ፡ እግዚአብሔርን፡ ካልፈራ፡ መቆረጥ፡ አይቀርለትም። 
+                     ኮትኳችና፡ አራሚ፡ የሌለው፡ አትክልት፡ አይረባም። ንጉሥና፡ መምህር፡ የሌላት፡ አገር፡ እንደዚሁ፡ ናት፤ ኃጢአት፡ ስትሠራ፡ ደስ፡ ይላታል፤ ኋላ፡ ግን፡ ፍሬ፡ ስታፈራ፡ ፍሬዋ፡ እሬት፡ ይሆናል።
+                  </ab>
+               </div>
+         </div>
+         </div>
       </body>
    </text>
 </TEI>
